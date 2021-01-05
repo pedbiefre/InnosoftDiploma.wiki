@@ -79,6 +79,54 @@ Cabe destacar la realización de **pruebas unitarias** sobre los elementos teste
 
 
 ### Visión global del proceso de desarrollo
+El proceso de desarrollo ha evolucionado conforme avanzaba el proyecto. Esto es debido a que en un principio se pensó en dar soporte a las jornadas Innosoft 2020, con la dificultad de que el periodo tiempo para el desarrollo desde que dió comienzo el proyecto hasta que se realizaron las jornadas era reducido.
+
+Debido a esto, el proyecto comenzó deprisa y no se definieron muy bien los procesos, por lo que, al principio, el repositorio en Git solo disponía de una rama main en la que se encontraba todo el código fuente de la aplicación. En contra de las buenas prácticas, en esta rama había código que a veces no funcionaba correctamente, pero era la forma más rápida de desarrollar la aplicación desde cero para el equipo.
+
+Partiendo de la base de que sólo se tenía una rama main, el proceso de desarrollo era simple:
+
+Creación de Issue en GitHub con el nombre de la funcionalidad a desarrollar.
+Asignación de la issue a la persona o personas que fueran encargadas de su desarrollo.
+Hacer pull del repositorio, recogiendo los cambios más recientes para mantenerlos actualizados.
+Apertura del proyecto en Visual Studio Code y desarrollo de la funcionalidad
+Una vez desarrollada, realización de pruebas para comprobar si la funcionalidad está bien integrada en la aplicación.
+Comprobación de que el resto de funcionalidades ya implementadas que eran funcionales lo siguen siendo.
+En caso de que las pruebas de **5** y **6** no hayan tenido un resultado satisfactorio, búsqueda y corrección de errores.
+Commit y push del trabajo realizado, explicando en el mensaje de commit lo que se ha desarrollado y detallando los cambios que podrían afectar a otras funcionalidades en un futuro.
+
+Para evitar el máximo número de errores de integración posible el equipo decidió trabajar de esta forma al tener una sola rama. El trabajo era secuencial y se realizaba en muchas ocasiones por conjuntos de personas comprobando el código a medida que se escribía de manera telemática vía Discord. Gracias a esto el trabajo logró realizarse sin errores de manera eficiente.
+
+Una vez concluidas las jornadas Innosoft 2020, el equipo se reunió con el tutor para acordar posibles funcionalidades para la aplicación. A partir de este momento, el repositorio se reestructuró de manera que el proceso fuera más paralelizable y estuviera más detallado.
+
+El proceso se modificó para que en la rama main siempre hubiera código que permitiera ejecutar la aplicación sin errores. Se creó una rama develop a partir de main y se estableció que para poder trabajar en paralelo sin necesidad de resolver demasiados conflictos en los merge, era buena idea generar una rama para cada issue de funcionalidad nueva. 
+
+De esta manera sería posible tener en la rama main el código funcional por completo, en la rama develop el código nuevo que requiere pruebas de haberse integrado correctamente y en las ramas por issue habría código nuevo.
+
+Si se quiere implementar una nueva funcionalidad, el proceso a seguir actualmente es el siguiente:
+
+Creación de la issue en GitHub con un nombre lo más explicativo posible. En caso de ser necesario, añadir una explicación de en qué consiste la funcionalidad en la descripción.
+Asignación de la issue a la persona o grupo de personas que vayan a estar implicadas en su desarrollo. 
+Movimiento de la issue de *To Do* a *In Progress*.
+Creación de una rama con un nombre referente a la issue a partir de develop.
+Desarrollo de la funcionalidad en la nueva rama, haciendo commit y push con cada avance significativo para facilitar a otra persona la incorporación al desarrollo de la funcionalidad si fuera necesario.
+Comprobación de que todo lo desarrollado funciona y no ha producido errores colaterales en otras funcionalidades.
+En caso de que en el paso **6** se descubran errores, corrección de éstos explicando lo realizado y el error encontrado brevemente en un mensaje de commit.
+Hacer merge de la rama de la issue a develop
+Comprobar si en develop se han producido más errores debido al merge, lanzando pruebas de regresión y realizando una comprobación manual de la aplicación para asegurarse de que no han habido problemas con la interfaz de usuario. 
+Una vez integrado todo correctamente en develop, si la issue contiene suficiente como para considerarse un incremento funcional, hacer merge a main
+Comprobación de que se integra el código correctamente en la rama main, realizando pruebas de regresión y pruebas manuales para la interfaz de la aplicación.
+Mover la issue de *In Progress* a *Done* y cerrarla
+
+Como puede verse, este proceso es más elaborado que el primero que se tenía. El principal fundamento seguido para la definición de este proceso es la detección temprana de fallos. Se pretende localizar todo error en el código lo antes posible para que no acarree futuros problemas y sea más difícil de localizar.
+
+El tratamiento de errores se hace al momento: siempre que se detecta un error en el código se trata de solventar. Actualmente no se ha encontrado un error tan complicado que requiera la creación de una issue propia, pero en caso de encontrarlo, se trataría de esa manera. 
+
+Una de las directrices que trata de seguirse es que todo el código en cualquier rama, no solo en la rama main, donde es obligatorio, sea ejecutable por sí solo y no elimine temporalmente ninguna funcionalidad (exceptuando, obviamente, las ramas de funcionalidades nuevas, en las que no se tendrá código nuevo de las ramas paralelas)
+
+Mediante este proceso es fácil incorporarse al desarrollo de una issue, dado que simplemente hay que hacer checkout a la rama de la misma, que contendrá el esqueleto principal de la aplicación definido en develop. 
+
+Cabe destacar que aunque se ha posibilitado el trabajo en paralelo con este método, el equipo sigue trabajando en grupo vía telemática, comprobando el código en tiempo real según se programa. Esto, para este proyecto está resultando clave, dado que la aplicación está desarrollada con librerías que el equipo desconocía hasta que se inició el proyecto. Mientras alguien programa, otro puede estar comprobando su código mientras busca información en la documentación de las librerías en busca de posibles métodos que no se estén teniendo en cuenta y que faciliten el desarrollo.
+
 ***
 ### Entorno de desarrollo
 Para la implementación de la aplicación InnoSoft Diplomas, se han utilizado los siguientes entornos de desarrollo por parte de los miembros del equipo de desarrollo.
