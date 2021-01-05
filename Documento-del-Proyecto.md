@@ -137,14 +137,25 @@ Para la implementación de la aplicación InnoSoft Diplomas, se han utilizado lo
 | Linux - Manjaro| 3.8.5 |Visual Studio Code|
 
 
-INSTALACION DE PYTHON
+**Instalación de Python**
 
-Una vez instalado Python....
+El unico requisito necesario para poder ejecutar sin ningún tipo de problemas la aplicación de InnoSoft Diplomas es tener una instalación del lenguaje Python en su versión 3.8.X, para ello, diríjase al siguiente enlace:
 
-INSTALACION DEL IDE (opcional)
-Una vez realizado los pasos previos...
+`https://www.python.org/downloads/`
 
-Los pasos para instalar el sistema son los siguientes:
+A continuación proceda a realizar la instalación de la versión **3.8**, el equipo de desarrollo recomienda el uso de la versión **3.8.5** o en su defecto, la versión **3.8.6**, la cuales han sido utilizadas durante el proceso de desarrollo de la aplicación y por tanto otorgan una compatibilidad testada a la hora de la ejecución.
+
+Una vez instalado Python, si desea consultar o ejecutar el código fuente, se recomienda la instalación de un IDE que permita leer y ejecutar archivos con extensión (.py), propias del lenguaje de programación Python. El equipo de desarrollo recomienda Visual Studio Code por ser el IDE utilizado durante las labores de desarrollo.
+
+**Instalación del IDE Visual Studio Code (opcional)**
+
+Para realizar la instalación de Visual Studio Code, visite el siguiente enlace, descargue el instalador y ejecutelo.
+
+`https://code.visualstudio.com/download`
+
+Una vez realizado los pasos previos, tiene su equipo preparado para ejecutar sin mayores problemas la aplicación InnoSoft Diplomas.
+
+**Los pasos para instalar el sistema son los siguientes:**
 
 En primer lugar es necesario clonar el repositorio.
 
@@ -172,10 +183,14 @@ Tras realizar esto se podrá observar cómo se abre la ventana principal generad
 
 Para realizar este tipo de ejecución, es necesario **descargar previamente el .exe** desde el **siguiente enlace** de MEGA (proximamente) el cual se deberá meter en la clonada previamente y NO deberá moverse de esta ruta.
 
-moverte entre carpetas
+Una vez descargado el archivo .exe y tras colocarlo en el directorio especificado, situase en el directorio de la aplicación y ejecute el archivo, si la instalación se ha llevado a cabo correctamente, se iniciará la aplicación InnoSoft Diplomas y podrá hacer uso de las funcionalidades ofrecidas.
 
 **CONSIDERACIONES**
-testeo en mas de un SO, compatibilidad wine, etc...
+
+Gracias a realizar un desarrollo en diferentes sistemas operativos, podemos afirmar, que la aplicación se ha desarrollado correctamente para poder ser ejecutada desde cualquier tipo de sistema Windows o cualquier distribución de Linux sin presentar ningún tipo de problemas.
+
+Aquellos usuarios de distribuciones de Linux que deseen ejecutar la aplicación desde el .exe podrán hacerlo haciendo uso de Wine, la herramienta ofertada por Linux que permite ejecutar aplicaciones de Windows.
+
 
 
 ***
