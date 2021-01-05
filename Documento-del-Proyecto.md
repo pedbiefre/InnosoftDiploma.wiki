@@ -99,9 +99,11 @@ A continuación se ofrecen dos alternativas para la ejecucion de la aplicación.
 
 En nuestro **IDE** o bien desde un **terminal**, nos dirigimos y abrimos la carpeta _InnosoftDiplomas_ generada a partir del clonar el repositorio en el paso anterior y una vez abierto:
 
-1. Instalamos los requisitos del sistema
+**1.1 Instalamos los requisitos del sistema**
 
 `pip install requirements.txt`
+
+**1.2 Ejecutamos el archivo .py**
 
 * Si se está usando un IDE,  seleccionamos el archivo InnosoftDiplomas.py (el cual se encuentra en la raíz del proyecto) y ejecutamos el archivo.
 * Si se está desde un terminal, llamamos al comando:
