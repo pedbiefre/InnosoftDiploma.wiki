@@ -1,3 +1,5 @@
+
+***
 ## Resumen ejecutivo
 Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información:
 
@@ -72,6 +74,8 @@ Además de las implementación que son tangibles por los usuarios, es necesario 
 
 Cabe destacar la realización de **pruebas unitarias** sobre los elementos testeables del código que se han realizado con el objetivo de aumentar la cobertura y corroborar el correcto funcionamiento de las restricciones de las diversas funciones a la hora de proceder a analizar los datos externos previos a la generación.
 
+
+***
 
 
 ### Visión global del proceso de desarrollo
