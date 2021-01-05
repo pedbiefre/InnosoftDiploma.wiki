@@ -48,7 +48,7 @@ Si en la aplicación nos centramos en diplomas automáticos de asistencia y hace
 La opción de poder permitir a los propios usuarios el poder generar sus diplomas con la mayor personalización posible era uno de los objetivos fundamentales de este proyecto, ya que abre puertas a una mayor cantidad de usuario que hagan uso de la aplicación.
 Internamente la gestión de la generación de diplomas automáticos (tanto de asistencia básico o custom como de organizador), se genera de tal manera que cuentan con funciones principales que tienen como objetivo seleccionar el fichero de extensión excel, leerlo y hacer llamadas a las funciones auxiliares correspondientes las cuales se encargan de procesar los datos leídos y aplicar diversas operaciones internas tales como guardar en variables los elementos deseados, definir la fuente a aplicar en la escritura, definir la plantilla sobre la que se va a trabajar y colocar en base a un sistema de coordenadas lo datos guardados en las variables para que aparezcan correctamente representados sobre el diploma una vez que se guarden y generen.
 
-La generación de los diplomas se hace mediante el uso de una librería llamada **_reportlab _** la cual nos permite implementar herramientas y bases para la generación de archivos con extensión pdf en Python.
+La generación de los diplomas se hace mediante el uso de una librería llamada **_reportlab_** la cual nos permite implementar herramientas y bases para la generación de archivos con extensión pdf en Python.
 
 El equipo de desarrollo utilizó estas herramientas, para favorecernos en sí de la posibilidad de generar archivos PDF y obtener así un mecanismo cómodo y un formato estándar e internacionalizado para nuestros archivos generados.
 
@@ -63,9 +63,15 @@ Siguiendo con la descripción del sistema, a continuación se encuentra las opci
 
 En concreto encontramos el selector de fuentes, el cual mediante una ventana y un OptionList nos permite seleccionar entre las fuentes instaladas en el sistema (se pueden añadir más fuentes así como mas plantillas introduciendolas en las respectivas carpetas fonts e images de la carpeta resources). Como se ha explicado anteriormente, las opciones de personalización de sistema se encuentran fundamentalmente vinculadas a la generación de diplomas de asistencia automáticos, aunque no se descarta la implementación futura de elección de colores para las fuentes o tamaño de las mismas.
 Por último encontramos la funcionalidad de enviar diplomas por correo automaticamente, la cual puede ser de gran utilidad para el comité encargado de gestionar las asistencias ya que puede reducir sustancialmente la carga de trabajo que provoca el realizar los envíos manualmente.
+
 Al hacer click en la opción de envío automático, se abrirá una nueva pestaña para iniciar sesión y una vez hecho login con nuestra cuenta de correos desde donde enviaremos los diplomas, se puede realizar el envío de los diplomas a los usuarios benefactores del mismo.
 
 Por último, en el menú de la ventana principal de la aplicación encontraremos la opción de poder salir de la aplicación y cerrar la misma.
+
+Además de las implementación que son tangibles por los usuarios, es necesario indicar que el sistema se ha construido llevando a cabo _**buenas prácticas**_ tales como ordenación de archivos según una **jerarquía** lógica de **carpetas**, **comentarios** de código para facilitar la tarea de futuros desarrolladores o generalizar las rutas de exportación de los diplomas de tal manera que queden siempre dentro del propio directorio del proyecto y sea más fácil de gestionar.
+
+Cabe destacar la realización de **pruebas unitarias** sobre los elementos testeables del código que se han realizado con el objetivo de aumentar la cobertura y corroborar el correcto funcionamiento de las restricciones de las diversas funciones a la hora de proceder a analizar los datos externos previos a la generación.
+
 
 
 ### Visión global del proceso de desarrollo
