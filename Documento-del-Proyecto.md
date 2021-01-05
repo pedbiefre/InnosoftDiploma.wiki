@@ -10,9 +10,9 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 | Alé Palacios, Francisco  | HORAS  | 14 | 250 | 6| 6|Generación de diplomas automáticos de organizador|
 | Biedma Fresno, Pedro  | HORAS    | C | LOC| TESTS| ISSUES|Personalización de diplomas automáticos de asistencia (básico y custom)|
 | Gata Fernández, José Manuel  | HORAS    | 14 | 453| 6| 6|Generación de diplomas automáticos de asistencia|
-| Losada Ostos, Guillermo  | HORAS    | C | LOC| TESTS| ISSUES|Introducir el incremento|
-| Merino Verde, Enrique  |HORAS    | C | LOC| TESTS| ISSUES|Introducir el incremento|
-| Yanes Ariza, Miguel  | HORAS    | C | LOC| TESTS| ISSUES|Introducir el incremento|
+| Losada Ostos, Guillermo  | HORAS    | C | LOC| TESTS| ISSUES|Envió automático de diplomas |
+| Merino Verde, Enrique  |HORAS    | C | LOC| TESTS| ISSUES|Generación de diplomas extraordinarios|
+| Yanes Ariza, Miguel  | HORAS    | C | LOC| TESTS| ISSUES|Creación de la aplicación de escritorio|
 
 A continuación se muestran las evidencias que corroboran los datos expuestos anteriormente en la tabla.
 
