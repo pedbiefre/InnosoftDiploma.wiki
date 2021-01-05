@@ -81,6 +81,39 @@ Cabe destacar la realización de **pruebas unitarias** sobre los elementos teste
 ### Visión global del proceso de desarrollo
 ***
 ### Entorno de desarrollo
+Para la implementación de la aplicación InnoSoft Diplomas, se han utilizado los siguientes entornos de desarrollo por parte de los miembros del equipo de desarrollo.
+
+| Sistema Operativo | Python (version) |IDE|
+| ------------- | ------------- |------------- |
+| Windows 10| 3.8.5 / 3.8.6|Visual Studio Code|
+| Linux - Manjaro| 3.8.5 |Visual Studio Code|
+
+Los pasos para instalar el sistema son los siguientes:
+En primer lugar es necesario clonar el repositorio.
+
+`git clone https://github.com/pedbiefre/InnosoftDiploma.git`
+
+A continuación se ofrecen dos alternativas para la ejecucion de la aplicación.
+
+**1. Ejecución del archivo .py del código fuente**
+
+En nuestro **IDE** o bien desde un **terminal**, nos dirigimos y abrimos la carpeta _InnosoftDiplomas_ generada a partir del clonar el repositorio en el paso anterior y una vez abierto:
+
+1. Instalamos los requisitos del sistema
+
+`pip install requirements.txt`
+
+* Si se está usando un IDE,  seleccionamos el archivo InnosoftDiplomas.py (el cual se encuentra en la raíz del proyecto) y ejecutamos el archivo.
+* Si se está desde un terminal, llamamos al comando:
+ `python InnosoftDiplomas.py` y ejecutamos.
+
+Tras realizar esto se podrá observar cómo se abre la ventana principal generada con _**Tkinter **_ de la aplicación correctamente y se podrá comenzar a hacer uso del sistema.
+
+**2. Ejecución del archivo .exe que contiene la aplicación.**
+
+Para realizar este tipo de ejecución, es necesario **descargar previamente el .exe** desde el **siguiente enlace** de MEGA (proximamente) el cual se deberá meter en la clonada previamente y NO deberá moverse de esta ruta.
+
+
 ***
 ### Gestión de incidencias
 ***
