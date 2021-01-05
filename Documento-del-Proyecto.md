@@ -20,7 +20,53 @@ INSERTAR IMAGENES
 No se aplica a innosoft-diplomas
 
 ### Descripción del sistema
-InnoSoft Diplomas es una aplicación de escritorio construida en base a Tkinter y Python
+InnoSoft Diplomas es una aplicación de escritorio construida en base a **Python** y **Tkinter** y haciendo uso de librerías tales como **_Numpy_**, **_Pandas_**, **_ReportLab_** y **_XlsxWriter_**.
+El objetivo fundamental del sistema es el de cubrir la necesidad de la generación de certificados y diplomas en cualquier tipo de evento que requiera de la necesidad de expedir este tipo de documentos acreditativos a sus participantes de una manera sencilla, intuitiva y automática.
+Como idea original, el generador de diplomas estaba orientado a cubrir su función dentro de los sucesivos eventos InnoSoft Days, celebrado en la Escuela Técnica Superior de Ingeniería Informática de Sevilla cada año, de ahí que reciba su nombre honor a la celebración de este evento. Sin embargo, la idea original ha ido evolucionando a lo largo del desarrollo hasta no solo cubrir esta necesidad concreta, sino también convirtiéndose en un generador de certificados y diplomas generalizado para poder ser utilizado en cualquier tipo de evento y pudiendo ser personalizado a gusto de cada organización.
+
+Al ejecutar la aplicación InnosoftDiplomas, se nos abrirá una aplicación de escritorio que contará con un menú superior donde se organizan de forma separada los distintos tipos de diplomas que pueden ser expedidos en función al tipo de generación aplicada, además encontrará las opciones de personalización de fuentes así como la opción del envío automático de los diplomas por correo.
+Este menú y ventana principales (así como todas las ventanas de la aplicación) han sido construidos en base a Tkinter, estándar para la generación de interfaces gráficas de usuario en Python.
+
+Durante la realización del proyecto, se han realizado las siguientes funcionalidades destacables a comentar.
+
+* Generación **automática** de diplomas de **asistencia** (básico y custom)
+* Generación **automática** de diplomas de **organizador**.
+* Generación de **diplomas especiales** (extraordinarios, ponente y organizador externo)
+* **Personalización** de textos, plantillas y fuentes.
+* **Envío automático** de diplomas por **correos**.
+
+Todas y cada una de estas funcionalidades han sido desarrolladas desde cero por la totalidad de los miembros que componen el equipo de desarrollo.
+Si realizamos un análisis funcional y arquitectónico por cada una de las funcionalidades, encontramos:
+En primer lugar la generación de los diplomas automáticos, quizás la funcionalidad más interesante del proyecto, ya que permite realizar la generación de una considerable cantidad de diplomas en poco tiempo, ayudando a reducir notablemente los costes de tiempo que se podrían acometer a causa de la generación manual de cada diploma.
+
+Para estas funcionalidades concretas ( Generación de diplomas automáticos de asistentes y generación de diplomas automáticos de organizador), hacemos uso de los **datos** que la aplicación **Evidentia** (usada por los diversos comités organizadores para la gestión de InnoSoft Days) nos permite exportar en formato Excel.
+
+Esta información contiene campos tales como nombre de los asistentes a las jornadas, apellidos, tipo de asistencia, comité (usado en la generación de diplomas de organizador), eventos asistidos u horas totales entre otros. El poder tratar con estos datos mediante el uso de las librerías Numpy y Pandas, hace que podamos extraer los campos que realmente nos son útiles para la generación de este tipo de diplomas.
+
+Si en la aplicación nos centramos en diplomas automáticos de asistencia y hacemos click en la opción, encontrará la primera configuración posible, obtener diplomas automáticos **BÁSICO** o **CUSTOM**. La diferencia entre ambos es que si hacemos uso de la opción BÁSICO, únicamente tendremos la opción de elegir donde se encuentra nuestro fichero excel a procesar, la plantilla será la elegida por defecto para las jornadas y no se ofrecerá ningún tipo de personalización extra, mientras que si escogemos la opción CUSTOM, se podrá acceder a un abanico de personalización de los diferentes textos que aparezcan en el diploma así como la plantilla a seleccionar, lo que ofrece un grado de personalización acorde a los gustos de los comités organizativos que harán uso de la aplicación.
+
+La opción de poder permitir a los propios usuarios el poder generar sus diplomas con la mayor personalización posible era uno de los objetivos fundamentales de este proyecto, ya que abre puertas a una mayor cantidad de usuario que hagan uso de la aplicación.
+Internamente la gestión de la generación de diplomas automáticos (tanto de asistencia básico o custom como de organizador), se genera de tal manera que cuentan con funciones principales que tienen como objetivo seleccionar el fichero de extensión excel, leerlo y hacer llamadas a las funciones auxiliares correspondientes las cuales se encargan de procesar los datos leídos y aplicar diversas operaciones internas tales como guardar en variables los elementos deseados, definir la fuente a aplicar en la escritura, definir la plantilla sobre la que se va a trabajar y colocar en base a un sistema de coordenadas lo datos guardados en las variables para que aparezcan correctamente representados sobre el diploma una vez que se guarden y generen.
+
+La generación de los diplomas se hace mediante el uso de una librería llamada **_reportlab _** la cual nos permite implementar herramientas y bases para la generación de archivos con extensión pdf en Python.
+
+El equipo de desarrollo utilizó estas herramientas, para favorecernos en sí de la posibilidad de generar archivos PDF y obtener así un mecanismo cómodo y un formato estándar e internacionalizado para nuestros archivos generados.
+
+Si continuamos analizando las funcionalidades dentro de la aplicación principal, a continuación encontramos la generación de los diplomas especiales.
+Este tipo de diplomas tienen por objetivo el ofrecer a un selecto grupo de personas una certificación especial por su labor realizada dentro del evento. El equipo hace la distinción entre 3 tipos, encontrando diplomas extraordinario, diplomas de ponentes y diplomas de organizador (se aplica este tipo de diploma para cubrir las posibles no presencia de organizadores externos dentro de Evidentia).
+
+La implementación de este tipo de diplomas pasa en primer lugar por la inserción en las correspondientes labels de las ventana de **_Tkinter_** , de la información a mostrar en los diplomas, esa información es recogida por la función de procesado de diplomas excepcionales y tras la aplicación de la plantilla correspondiente (existe una para cada tipo de diploma especial) y la fuente de texto a usar, se aplica sobre la plantilla seleccionada en el correspondiente espacio marcado por las coordenadas.
+
+Para facilitar la tarea de localización de los diplomas generados, todas las opciones cuentan con una pequeña ventana informativa, la cual se lanza si todo ha funcionado correctamente, que indica el número de diplomas generados (aplicable únicamente a diplomas automáticos) y la ruta donde el usuario podrá encontrar el resultado de aplicar los mecanismos de generación.
+
+Siguiendo con la descripción del sistema, a continuación se encuentra las opciones de personalización.
+
+En concreto encontramos el selector de fuentes, el cual mediante una ventana y un OptionList nos permite seleccionar entre las fuentes instaladas en el sistema (se pueden añadir más fuentes así como mas plantillas introduciendolas en las respectivas carpetas fonts e images de la carpeta resources). Como se ha explicado anteriormente, las opciones de personalización de sistema se encuentran fundamentalmente vinculadas a la generación de diplomas de asistencia automáticos, aunque no se descarta la implementación futura de elección de colores para las fuentes o tamaño de las mismas.
+Por último encontramos la funcionalidad de enviar diplomas por correo automaticamente, la cual puede ser de gran utilidad para el comité encargado de gestionar las asistencias ya que puede reducir sustancialmente la carga de trabajo que provoca el realizar los envíos manualmente.
+Al hacer click en la opción de envío automático, se abrirá una nueva pestaña para iniciar sesión y una vez hecho login con nuestra cuenta de correos desde donde enviaremos los diplomas, se puede realizar el envío de los diplomas a los usuarios benefactores del mismo.
+
+Por último, en el menú de la ventana principal de la aplicación encontraremos la opción de poder salir de la aplicación y cerrar la misma.
+
 
 ### Visión global del proceso de desarrollo
 
