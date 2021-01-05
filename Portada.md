@@ -14,7 +14,7 @@
 * Merino Verde, Enrique (10)
 * Yanes Ariza, Miguel (10)
 
-Enlaces de interés:
+## Enlaces de interés:
 
 * [Repositorio de código](https://github.com/pedbiefre/InnosoftDiploma/)
 
