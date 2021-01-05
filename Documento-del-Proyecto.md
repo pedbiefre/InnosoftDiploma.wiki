@@ -17,10 +17,10 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 A continuación se muestran las evidencias que corroboran los datos expuestos anteriormente en la tabla.
 
 INSERTAR IMAGENES
-
+***
 ### Integración con otros equipos
 No se aplica a innosoft-diplomas
-
+***
 ### Descripción del sistema
 InnoSoft Diplomas es una aplicación de escritorio construida en base a **Python** y **Tkinter** y haciendo uso de librerías tales como **_Numpy_**, **_Pandas_**, **_ReportLab_** y **_XlsxWriter_**.
 El objetivo fundamental del sistema es el de cubrir la necesidad de la generación de certificados y diplomas en cualquier tipo de evento que requiera de la necesidad de expedir este tipo de documentos acreditativos a sus participantes de una manera sencilla, intuitiva y automática.
