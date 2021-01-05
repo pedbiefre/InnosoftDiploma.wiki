@@ -6,7 +6,7 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Alé Palacios, Francisco  | HORAS  | 14 | 250 | 6| 6|Generación de diplomas automáticos de organizador|
-| Biedma Fresno, Pedro  | HORAS    | C | LOC| TESTS| ISSUES|Introducir el incremento|
+| Biedma Fresno, Pedro  | HORAS    | C | LOC| TESTS| ISSUES|Personalización de diplomas automáticos de asistencia (básico y custom)|
 | Gata Fernández, José Manuel  | HORAS    | 14 | 453| 6| 6|Generación de diplomas automáticos de asistencia|
 | Losada Ostos, Guillermo  | HORAS    | C | LOC| TESTS| ISSUES|Introducir el incremento|
 | Merino Verde, Enrique  |HORAS    | C | LOC| TESTS| ISSUES|Introducir el incremento|
