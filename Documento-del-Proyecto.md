@@ -16,7 +16,7 @@ A continuación se muestran las evidencias que corroboran los datos expuestos an
 
 INSERTAR IMAGENES
 
-### Indicadores del proyecto
+### Integración con otros equipos
 No se aplica a innosoft-diplomas
 
 ### Descripción del sistema
