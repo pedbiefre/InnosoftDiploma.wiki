@@ -88,7 +88,16 @@ Para la implementación de la aplicación InnoSoft Diplomas, se han utilizado lo
 | Windows 10| 3.8.5 / 3.8.6|Visual Studio Code|
 | Linux - Manjaro| 3.8.5 |Visual Studio Code|
 
+
+INSTALACION DE PYTHON
+
+Una vez instalado Python....
+
+INSTALACION DEL IDE (opcional)
+Una vez realizado los pasos previos...
+
 Los pasos para instalar el sistema son los siguientes:
+
 En primer lugar es necesario clonar el repositorio.
 
 `git clone https://github.com/pedbiefre/InnosoftDiploma.git`
@@ -114,6 +123,11 @@ Tras realizar esto se podrá observar cómo se abre la ventana principal generad
 **2. Ejecución del archivo .exe que contiene la aplicación.**
 
 Para realizar este tipo de ejecución, es necesario **descargar previamente el .exe** desde el **siguiente enlace** de MEGA (proximamente) el cual se deberá meter en la clonada previamente y NO deberá moverse de esta ruta.
+
+moverte entre carpetas
+
+**CONSIDERACIONES**
+testeo en mas de un SO, compatibilidad wine, etc...
 
 
 ***
