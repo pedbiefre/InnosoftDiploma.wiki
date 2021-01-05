@@ -81,41 +81,41 @@ Cabe destacar la realización de **pruebas unitarias** sobre los elementos teste
 ### Visión global del proceso de desarrollo
 El proceso de desarrollo ha evolucionado conforme avanzaba el proyecto. Esto es debido a que en un principio se pensó en dar soporte a las jornadas Innosoft 2020, con la dificultad de que el periodo tiempo para el desarrollo desde que dió comienzo el proyecto hasta que se realizaron las jornadas era reducido.
 
-Debido a esto, el proyecto comenzó deprisa y no se definieron muy bien los procesos, por lo que, al principio, el repositorio en Git solo disponía de una rama main en la que se encontraba todo el código fuente de la aplicación. En contra de las buenas prácticas, en esta rama había código que a veces no funcionaba correctamente, pero era la forma más rápida de desarrollar la aplicación desde cero para el equipo.
+Debido a esto, el proyecto comenzó deprisa y no se definieron muy bien los procesos, por lo que, al principio, el repositorio en Git solo disponía de **una rama main** en la que se encontraba todo el código fuente de la aplicación. En contra de las buenas prácticas, en esta rama había código que a veces no funcionaba correctamente, pero era la forma más rápida de desarrollar la aplicación desde cero para el equipo.
 
-Partiendo de la base de que sólo se tenía una rama main, el proceso de desarrollo era simple:
+Partiendo de la base de que sólo se tenía una rama main, el proceso de desarrollo **era** simple:
 
-Creación de Issue en GitHub con el nombre de la funcionalidad a desarrollar.
-Asignación de la issue a la persona o personas que fueran encargadas de su desarrollo.
-Hacer pull del repositorio, recogiendo los cambios más recientes para mantenerlos actualizados.
-Apertura del proyecto en Visual Studio Code y desarrollo de la funcionalidad
-Una vez desarrollada, realización de pruebas para comprobar si la funcionalidad está bien integrada en la aplicación.
-Comprobación de que el resto de funcionalidades ya implementadas que eran funcionales lo siguen siendo.
-En caso de que las pruebas de **5** y **6** no hayan tenido un resultado satisfactorio, búsqueda y corrección de errores.
-Commit y push del trabajo realizado, explicando en el mensaje de commit lo que se ha desarrollado y detallando los cambios que podrían afectar a otras funcionalidades en un futuro.
+> 1. Creación de Issue en GitHub con el nombre de la funcionalidad a desarrollar.
+> 2. Asignación de la issue a la persona o personas que fueran encargadas de su desarrollo.
+> 3. Hacer pull del repositorio, recogiendo los cambios más recientes para mantenerlos actualizados.
+> 4. Apertura del proyecto en Visual Studio Code y desarrollo de la funcionalidad
+> 5. Una vez desarrollada, realización de pruebas para comprobar si la funcionalidad está bien integrada en la aplicación.
+> 6. Comprobación de que el resto de funcionalidades ya implementadas que eran funcionales lo siguen siendo.
+> 7. En caso de que las pruebas de **5** y **6** no hayan tenido un resultado satisfactorio, búsqueda y corrección de errores.
+> 8. Commit y push del trabajo realizado, explicando en el mensaje de commit lo que se ha desarrollado y detallando los cambios que podrían afectar a otras funcionalidades en un futuro.
 
 Para evitar el máximo número de errores de integración posible el equipo decidió trabajar de esta forma al tener una sola rama. El trabajo era secuencial y se realizaba en muchas ocasiones por conjuntos de personas comprobando el código a medida que se escribía de manera telemática vía Discord. Gracias a esto el trabajo logró realizarse sin errores de manera eficiente.
 
 Una vez concluidas las jornadas Innosoft 2020, el equipo se reunió con el tutor para acordar posibles funcionalidades para la aplicación. A partir de este momento, el repositorio se reestructuró de manera que el proceso fuera más paralelizable y estuviera más detallado.
 
-El proceso se modificó para que en la rama main siempre hubiera código que permitiera ejecutar la aplicación sin errores. Se creó una rama develop a partir de main y se estableció que para poder trabajar en paralelo sin necesidad de resolver demasiados conflictos en los merge, era buena idea generar una rama para cada issue de funcionalidad nueva. 
+El proceso se modificó para que en la rama **main** siempre hubiera código que permitiera ejecutar la aplicación sin errores. Se creó una rama **develop** a partir de main y se estableció que para poder trabajar en paralelo sin necesidad de resolver demasiados conflictos en los merge, era buena idea generar **una rama para cada issue** de funcionalidad nueva. 
 
-De esta manera sería posible tener en la rama main el código funcional por completo, en la rama develop el código nuevo que requiere pruebas de haberse integrado correctamente y en las ramas por issue habría código nuevo.
+De esta manera sería posible tener en la rama **main** el código funcional por completo, en la rama **develop** el código nuevo que requiere pruebas de haberse integrado correctamente y en las **ramas por issue** habría código nuevo.
 
-Si se quiere implementar una nueva funcionalidad, el proceso a seguir actualmente es el siguiente:
+Si se quiere implementar una nueva funcionalidad, el proceso a seguir **actualmente** es el siguiente:
 
-Creación de la issue en GitHub con un nombre lo más explicativo posible. En caso de ser necesario, añadir una explicación de en qué consiste la funcionalidad en la descripción.
-Asignación de la issue a la persona o grupo de personas que vayan a estar implicadas en su desarrollo. 
-Movimiento de la issue de *To Do* a *In Progress*.
-Creación de una rama con un nombre referente a la issue a partir de develop.
-Desarrollo de la funcionalidad en la nueva rama, haciendo commit y push con cada avance significativo para facilitar a otra persona la incorporación al desarrollo de la funcionalidad si fuera necesario.
-Comprobación de que todo lo desarrollado funciona y no ha producido errores colaterales en otras funcionalidades.
-En caso de que en el paso **6** se descubran errores, corrección de éstos explicando lo realizado y el error encontrado brevemente en un mensaje de commit.
-Hacer merge de la rama de la issue a develop
-Comprobar si en develop se han producido más errores debido al merge, lanzando pruebas de regresión y realizando una comprobación manual de la aplicación para asegurarse de que no han habido problemas con la interfaz de usuario. 
-Una vez integrado todo correctamente en develop, si la issue contiene suficiente como para considerarse un incremento funcional, hacer merge a main
-Comprobación de que se integra el código correctamente en la rama main, realizando pruebas de regresión y pruebas manuales para la interfaz de la aplicación.
-Mover la issue de *In Progress* a *Done* y cerrarla
+> 1. Creación de la issue en GitHub con un nombre lo más explicativo posible. En caso de ser necesario, añadir una explicación de en qué consiste la funcionalidad en la descripción.
+> 2. Asignación de la issue a la persona o grupo de personas que vayan a estar implicadas en su desarrollo. 
+ > 3. Movimiento de la issue de *To Do* a *In Progress*.
+ > 4. Creación de una rama con un nombre referente a la issue a partir de develop.
+> 5. Desarrollo de la funcionalidad en la nueva rama, haciendo commit y push con cada avance significativo para facilitar a otra persona la incorporación al desarrollo de la funcionalidad si fuera necesario.
+> 6. Comprobación de que todo lo desarrollado funciona y no ha producido errores colaterales en otras funcionalidades.
+> 7. En caso de que en el paso **6** se descubran errores, corrección de éstos explicando lo realizado y el error encontrado brevemente en un mensaje de commit.
+ > 8. Hacer merge de la rama de la issue a develop
+> 9. Comprobar si en develop se han producido más errores debido al merge, lanzando pruebas de regresión y realizando una comprobación manual de la aplicación para asegurarse de que no han habido problemas con la interfaz de usuario. 
+> 10. Una vez integrado todo correctamente en develop, si la issue contiene suficiente como para considerarse un incremento funcional, hacer merge a main
+> 11. Comprobación de que se integra el código correctamente en la rama main, realizando pruebas de regresión y pruebas manuales para la interfaz de la aplicación.
+> 12. Mover la issue de *In Progress* a *Done* y cerrarla
 
 Como puede verse, este proceso es más elaborado que el primero que se tenía. El principal fundamento seguido para la definición de este proceso es la detección temprana de fallos. Se pretende localizar todo error en el código lo antes posible para que no acarree futuros problemas y sea más difícil de localizar.
 
