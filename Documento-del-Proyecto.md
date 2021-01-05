@@ -109,7 +109,7 @@ En nuestro **IDE** o bien desde un **terminal**, nos dirigimos y abrimos la carp
 * Si se está desde un terminal, llamamos al comando:
  `python InnosoftDiplomas.py` y ejecutamos.
 
-Tras realizar esto se podrá observar cómo se abre la ventana principal generada con _**Tkinter **_ de la aplicación correctamente y se podrá comenzar a hacer uso del sistema.
+Tras realizar esto se podrá observar cómo se abre la ventana principal generada con _**Tkinter**_ de la aplicación correctamente y se podrá comenzar a hacer uso del sistema.
 
 **2. Ejecución del archivo .exe que contiene la aplicación.**
 
