@@ -265,7 +265,21 @@ En concreto las columnas que ofrece Zenhub para su gestión de incidencias son N
 * **Review/QA**, en esta columna se encuentran las incidencias que se han terminado de resolver pero que requieren de una revisión o aseguramiento de la calidad por parte de otro miembro del equipo antes de considerarlas finalizadas.
 
 * **Done**, en esta columna se encuentran las incidencias que se han terminado de solventar por completo.
-* **Closed**, en esta columna se encuentran las incidencias finalizadas que se han dado por 
+
+* **Closed**, en esta columna se encuentran las incidencias finalizadas que se han dado por cerradas.
+
+Si ponemos todo en práctica y generamos una incidencia de ejemplo, como _Envío de Correos Automáticos_, el proceso a seguir para cumplimentar la gestión de esta incidencia de una manera correcta sería la siguiente.
+
+> 1. El equipo de desarrollo se reúne y acuerda la funcionalidad “Envío de Diplomas por Correos Automáticos”.
+> 2. Se genera una nueva incidencias y se le atribuyen las propiedades requeridas, en este caso tendrá como label (Enhancement), como milestone (Jornadas Innosoft 2021) y como assignes (Guillermo Losada Ostos).
+> 3. Esta nueva incidencia aparece en nuestro tablero en la columna New Issues, pero como va a ser realizada dentro del Sprint actual, se mueva hacia Sprint Backlog.
+> 4. Una vez ahí se produce la gestión del código fuente donde se genera una rama para solventar esta funcionalidad.
+> 5. Cuando el miembro comienza a realizar la incidencia, mueve la misma desde Sprint Backlog hasta In Progress.
+> 6. Cuando decide que dicha funcionalidad está terminada la mueve hasta Review/QA donde otro compañero realizará un testeo de la misma en busca de incongruencias u errores y asegurará la calidad de la misma.
+> 7. Una vez solventado los errores (si existen), se da la tarea por finalizada y se mueve a Done.
+> 8. Si esta no requiere de ningún tipo de tratamiento más se mueve a Closed y se da por cerrada y resuelta dicha incidencia.
+> 9. La incidencia cerrada aparece tachada junto a las demás incidencias del proyecto que se han dado por terminadas y cerradas en la columna Closed.
+
 
 
 ***
