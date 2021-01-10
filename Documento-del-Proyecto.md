@@ -195,6 +195,79 @@ Aquellos usuarios de distribuciones de Linux que deseen ejecutar la aplicación 
 
 ***
 ### Gestión de incidencias (EN PROCESO)
+
+Dentro del equipo de innosoft-diplomas, hemos realizado un proceso organizado y ordenado para la gestión de las incidencias del proyecto a desarrollar.
+
+En concreto, el proceso de gestión de estas incidencias se basa en el correcto uso de la sección Project de GitHub, pero sobre todo en el correcto uso de la extensión ZenHub, para la gestión de proyectos desde GitHub.
+
+Al tratarse de un tipo de equipo donde solo ocurren incidencias internas, ya que no existe integración con otros grupos que delegan en la generación de incidencias externas, se procede a explicar con sumo detalle el proceso correcto que el equipo de desarrollo ha utilizado para gestionar todas y cada una de las incidencias internas que han surgido a lo largo del desarrollo completo del producto.
+Con se indica, las incidencias internas son aquellas relacionadas con el propio equipo de desarrollo.
+
+Para empezar, señalamos que el equipo de desarrollo genera incidencias en función de los objetivos a alcanzar para lograr una óptima solución para el producto, así pues, en primer lugar el equipo cuenta con un simple tablero Kanban, para la gestión y consulta rápida pero no detallada de la gestión y estado de las incidencias del proyecto. Este tablero, cuenta con tres columnas:
+
+* **To Do**, En la cual se encuentran aquellas incidencias que no se han comenzado a resolver.
+
+* **In Progress**, donde encontraremos aquellas incidencias que han empezado a ser gestionadas por el equipo de desarrollo pero que no se han finalizado.
+
+* **Done**, columna final donde se recogen aquellas incidencias que se han terminado de solventar.
+
+A pesar de ser este método uno de los mas utilizados y comunes para la gestión simple y eficaz de las incidencias, el equipo de trabajo decidió realizar una gestión más concreta de las mismas, utilizando, como se indico anteriormente, Zenhub. 
+
+Gracias al uso de Zenhub, podemos obtener no solo un seguimiento detallado de las incidencias, sino también, informes de gran valor que nos indican como se ha ido adaptando el equipo a las fechas topes de entrega y como se ha adaptado al uso de metodologías ágiles durante el desarrollo.
+
+* _**¿Cómo y cuándo se generan incidencias dentro de innosoft-diplomas?**_
+
+En primer lugar, el equipo de desarrollo se reúne en una reunión y se produce un intercambio de ideas entre todos con el objetivo de seleccionar aquellas que proporcionen mayor valor a la solución y que aporten a nuestro proyecto, funcionalidades únicas distintivas del resto de proyecto competidores.
+
+Una vez seleccionada las incidencias, las cuales obligatoriamente deben abarcar el ciclo completo de desarrollo del software además de la correspondiente documentación, se procede a analizar dichas incidencias.
+
+Comúnmente ocurre, que las incidencias que el equipo de desarrollo ha pensado son demasiado grande e inabarcables para una asignación unipersonal. Por tanto se requiere que estas sean divididas en incidencias más pequeñas y más fácilmente abordable. 
+
+Nuestras incidencias están construidas de una manera peculiar, cada una de ellas contiene cierta información útil que permite conocer a fondo en qué consiste, localizarla dentro del ciclo de vida del software, conocer cual será su tiempo limite de desarrollo y qué persona/s están asignadas para resolverla.
+
+Estas características se denominan: **_Labels_**, **_Milestone_**, **_Assignes_**.
+
+En concreto, dentro de nuestro proyecto, las Labels o etiquetas, pueden tener varios tipos, siendo estos:
+
+* **Documentation**, las incidencias marcadas con esta etiqueta son aquellas destinadas a labores de documentación sobre el proyecto, medidas, diarios, etc.
+
+* **Enhancement**, son incidencias que trabajan para obtener una nueva funcionalidad dentro del proyecto.
+
+* **Testing**, son incidencias dedicadas a realización de labores de pruebas sobre el código generado, para comprobar el correcto funcionamiento de este.
+
+Dentro de _Milestone_, encontraremos información sobre a que milestone o sprint pertenece la incidencia. Conocido el milestone podemos saber cual es el tiempo límite de realización de la tarea. Dentro de nuestro proyecto, todas las tareas quedan englobadas en dos milestones en concreto:
+
+* **Jornadas InnoSoft 2020**, tareas realizadas para dar soporte al comité que gestiona las asistencias a las jornadas 2020. Estas tareas hacen que el entregable sea un producto minino viable y que da el soporte mínimo para automatizar labore propias de dicho comité.
+
+* **Jornadas InnoSoft 2021**, tareas que se realizan para dar futuro soporte al comité que se encargará de gestionar las asistencias en las futuras jornadas de 2021. Estas tareas completan el producto mínimo entregado en las jornadas de 2020 además de incluir nuevas funcionalidades que lo convierte en un competente generador de diplomas.
+
+Por último, dentro de **Assignes**, se gestionará la asignación del personal dentro del equipo de desarrollo encargado de la correcta realización de estas incidencias. Además de la correcta gestión de estas dentro del propio tablero Kanban y de Zenhub.
+
+Las incidencias una vez separadas y divididas correctamente, son creadas por la totalidad del equipo de desarrollo, entre los cuales se discute y se acuerda quienes serán los encargados de realizar las incidencias.
+
+Todas las incidencias excepto aquellas que contienen la etiqueta Documentation, señalan a uno o varios commit dentro de la gestión de código en ramas que se explica en el siguiente apartado.
+
+Una vez explicado cómo y cuándo se generan las incidencias y cuál es el contenido de las mismas, pasamos a explicar cual ha sido la plantilla de gestión de incidencias que equipo ha seguido.
+
+Como se ha mencionado repetidas veces dentro de este apartado, se ha hecho uso de la herramienta Zenhub para la gestión de incidencias, su tablero ofrece un abanico de columnas las cuales son utilizadas por el equipo de desarrollo para conocer exactamente el estado de una incidencia.
+En concreto las columnas que ofrece Zenhub para su gestión de incidencias son New Issues, Icebox, Product Backlog, Sprint Backlog, In Progress, Review/QA, Done, Closed.
+
+* **New Issues**, en esta columna se sitúan todas aquellas incidencias de reciente creación y que no se han gestionado aún. Se encuentran a la espera de asignación de personal, milestone y label.
+
+* **Icebox**, en esta columna se sitúan aquellas incidencias que no se sabe a ciencia cierta si van a ser resueltas o no, no tienen asignación de milestone, pero se toman en cuenta para posibles futuras implementaciones. 
+
+* **Product Backlog**, en esta columna se sitúan, todas las incidencias a realizar para solventar el proyecto, independientemente de su milestone asignado.
+
+* **Sprint Backlog**, en esta columna se encuentran las incidencias que se realizaran durante el milestone en curso y que generan nuevas funcionalidades y valor a la aplicación.
+
+* **In Progress**, en esta columna se encuentran las incidencias que se han empezado a gestionar y resolver pero que no están finalizadas.
+
+* **Review/QA**, en esta columna se encuentran las incidencias que se han terminado de resolver pero que requieren de una revisión o aseguramiento de la calidad por parte de otro miembro del equipo antes de considerarlas finalizadas.
+
+* **Done**, en esta columna se encuentran las incidencias que se han terminado de solventar por completo.
+* **Closed**, en esta columna se encuentran las incidencias finalizadas que se han dado por 
+
+
 ***
 ### Gestión del código fuente
 ***
