@@ -194,7 +194,7 @@ Aquellos usuarios de distribuciones de Linux que deseen ejecutar la aplicación 
 
 
 ***
-### Gestión de incidencias
+### Gestión de incidencias (EN PROCESO)
 ***
 ### Gestión del código fuente
 ***
