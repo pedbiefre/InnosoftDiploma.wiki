@@ -282,7 +282,7 @@ Si ponemos todo en práctica y generamos una incidencia de ejemplo, como _Envío
 
 Como se aprecia, este método de gestión de incidencias es sumamente organizado y requiere de pasos previos y una continua atención para que en sí la totalidad de la gestión de incidencias cobre sentido y todos los miembros del equipo, para el caso del ejemplo anterior, conozcan con total exactitud el estado de la incidencia “Envío de Diplomas por Correo Automáticos”. 
 
-Se observa que la gestión de las incidencias está estrechamente relacionada con la gestión del código fuente, en el siguiente apartado se especifica de una manera concisa en qué consiste y como el equipo la ha abordado.
+Se observa que la gestión de las incidencias está estrechamente relacionada con la gestión del código fuente, en el siguiente apartado se especifica de una manera concisa en qué consiste y cómo el equipo la ha abordado.
 
 
 ***
