@@ -287,6 +287,34 @@ Se observa que la gestión de las incidencias está estrechamente relacionada co
 
 ***
 ### Gestión del código fuente
+El proceso de gestión de código fuente se ha enfocado de una manera variable, siendo posible hacer commit de una cantidad de cambios pequeña o hacerlo de un gran número de cambios en el código.
+El código se considera preparado para hacerse commit cuando cumple las siguientes condiciones:
+1. Se ha realizado un cambio de importancia en el código
+2. Se ha comprobado que el cambio funciona por sí mismo
+Para realizar el commit, hay que estar desarrollando en la misma rama a la que el código modificado pertenece, es decir, si estamos realizando cambios a la funcionalidad de generación de diplomas automáticos, el cambio deberá subirse a la rama de esa misma feature.
+La excepción con esto es cuando se detectan errores que no son lo suficientemente grandes como para crear una rama de hotfix. En estos casos, se implementa el cambio en la rama en la que se esté programando la feature que sea, en la que se haya encontrado el error y se desarrolla el cambio para solucionarlo. Una vez completado, se realiza un commit con estos cambios.
+
+Como ejemplo de commits realizados siguiendo estas pautas, podemos encontrar los siguientes:
+1. [Implementación envío automático de diplomas por correo](https://github.com/pedbiefre/InnosoftDiploma/commit/103ffb0158745a9d3b99c5c4d767db22897e90e7)
+2. [Actualización funcionalidad envío correos](https://github.com/pedbiefre/InnosoftDiploma/commit/3a3395c3f5ff1ef2f94296b95403f48a72c04b9e)
+3. [Errores en tests corregidos](https://github.com/pedbiefre/InnosoftDiploma/commit/019acc9fe1497568f04c3a6a9a921b7db55ef100)
+
+Al ser un proyecto Innosoft, el equipo no ha trabajado integrándose con uno que lo englobe, por lo que el repositorio se ha gestionado enteramente para este proyecto por los integrantes de este proyecto. El repositorio está estructurado siguiendo un esquema de GitFlow, con las siguientes ramas:
+
+* main: Rama principal del proyecto, en la que se encuentra todo el código funcional que se ha verificado para realizar una release.
+* develop: Rama principal de desarrollo, en la que se encuentra código de desarrollo, es decir, puede haber momentos en los que esta rama tenga algún error de integración fruto de un mal merge de las ramas feature. En esta rama a veces se implementan "parches" rápidos a errores encontrados en el código por los que no merece la pena abrir una nueva rama.
+* feature: Ramas que parten de develop y que se generan para cada feature nueva a implementar. En ellas se desarrolla el código que generará la característica requerida. Una vez finalizado el desarrollo, estas ramas vuelven a hacer merge a develop, requiriendo en algunas ocasiones de solución de conflictos de mergeo derivados de la modificación de archivos coincidentes en varias ramas feature.
+* release: Ramas que sirven para la preparación y liberación de una nueva versión del producto. En ellas se concentra el incremento funcional generado en la rama develop, que normalmente llegados a este punto ya ha sido integrado y probado. Para la preparación de la release se realizan pruebas de interfaz de usuario manualmente, se comprueba que todas las funcionalidades ya desarrolladas y las que van a ser incorporadas en la nueva versión funcionen correctamente entre sí. Es en estas ramas en las que se solucionan todos los errores no detectados durante el desarrollo y donde se incorpora documentación al proyecto, tales como READMEs, o pequeños archivos de explicación de configuraciones de la aplicación.
+* hotfix: Ramas de corrección de errores. Son ramas que parten de develop o de master, según dónde se localicen los errores. Se crean una vez se detecta un error o un conjunto de errores tan grandes que son inabarcables en un solo commit. Una vez se resuelven los fallos, se vuelven a mergear a develop, si partieron de esta, o a master y a develop, si partieron de master. Estas ramas no pueden existir si se está preparando una release, dado que es ahí donde se deben solucionar todos los errores que se encuentren.
+
+El modo de uso de esta estructura desde que se comienza a trabajar hasta que se lanza la versión del producto, sin que se encontrasen errores que supusieran la creación de una rama hotfix, es el siguiente:
+1. Implementación de incrementos funcionales en ramas feature, generadas de 1 en 1 para cada funcionalidad a desarrollar.
+2. Merge e integración de las ramas feature en develop, tratando los errores que se encuentren fruto de posibles conflictos.
+3. Creación de rama release a partir de develop para la preparación de la versión a lanzar, realizando pruebas en ella con todo el código de develop y solucionando cualquier error encontrado durante las pruebas, de manera que la versión tenga todos los errores encontrados resueltos. Creación o actualización de los documentos de la aplicación, tales como el README o archivos de configuración.
+4. Merge de la rama release a main, etiquetando la versión de la aplicación y comprobando que en el merge no ha habido conflictos y, de haberlos, solucionarlos para que todo funcione correctamente.
+
+En cualquier momento de este proceso, salvo a partir del paso 3, podría detectarse un error de gran magnitud en main o develop que requiriera de la creación de una rama hotfix para ser resuelto. En esta rama no solo se busca solucionar el error por el cual ha sido creada, sino que se estudian las posibles soluciones del mismo y se trazan posibles consecuencias que haya de aplicar cada solución, pudiendo generar estas errores de propagación, que deberán solucionarse también, de manera que la funcionalidad o funcionalidades a las que afectaba el error original terminen siendo completamente utilizables tal y como se estableció. Además, deberá comprobarse que la solución no cree nuevos conflictos con otras funcionalidades que tengan relación, directa o indirecta, con la funcionalidad del error original.
+
 ***
 ### Gestión de la construcción e integración continua
 ***
