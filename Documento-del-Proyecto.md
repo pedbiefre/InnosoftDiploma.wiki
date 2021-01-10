@@ -194,7 +194,7 @@ Aquellos usuarios de distribuciones de Linux que deseen ejecutar la aplicación 
 
 
 ***
-### Gestión de incidencias (EN PROCESO)
+### Gestión de incidencias
 
 Dentro del equipo de innosoft-diplomas, hemos realizado un proceso organizado y ordenado para la gestión de las incidencias del proyecto a desarrollar.
 
@@ -280,6 +280,9 @@ Si ponemos todo en práctica y generamos una incidencia de ejemplo, como _Envío
 > 8. Si esta no requiere de ningún tipo de tratamiento más se mueve a Closed y se da por cerrada y resuelta dicha incidencia.
 > 9. La incidencia cerrada aparece tachada junto a las demás incidencias del proyecto que se han dado por terminadas y cerradas en la columna Closed.
 
+Como se aprecia, este método de gestión de incidencias es sumamente organizado y requiere de pasos previos y una continua atención para que en sí la totalidad de la gestión de incidencias cobre sentido y todos los miembros del equipo, para el caso del ejemplo anterior, conozcan con total exactitud el estado de la incidencia “Envío de Diplomas por Correo Automáticos”. 
+
+Se observa que la gestión de las incidencias está estrechamente relacionada con la gestión del código fuente, en el siguiente apartado se especifica de una manera concisa en qué consiste y como el equipo la ha abordado.
 
 
 ***
