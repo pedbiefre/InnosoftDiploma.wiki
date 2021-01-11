@@ -322,7 +322,7 @@ Una parte fundamental del desarrollo de la aplicación InnoSoft Diplomas es la c
 
 Desde el punto de vista técnico es fundamental **_garantizar la consistencia_** de estos cambios y son necesarios mecanismos que nos proporcionen cierta _**información sobre la integridad del proyecto**_ cada vez que estos cambios son añadidos. 
 
-Es por ello por lo que desde innosoft-diplomas hacemos uso de herramientas tales como **Travis-CI** o **Codacy **para llevar un control de la integridad del equipo y analizar una serie de métricas interesantes que nos aportan información útil y de valor para tener en cuenta en futuras correcciones, modificaciones o nuevas implementaciones de código.
+Es por ello por lo que desde innosoft-diplomas hacemos uso de herramientas tales como **Travis-CI** o **Codacy** para llevar un control de la integridad del equipo y analizar una serie de métricas interesantes que nos aportan información útil y de valor para tener en cuenta en futuras correcciones, modificaciones o nuevas implementaciones de código.
 
 De esta manera, logramos que a partir de un commit de código fuente, es posible realizar de forma automática procesos tales como:
 * Comprobación de la compilación del código fuente.
@@ -332,7 +332,7 @@ De esta manera, logramos que a partir de un commit de código fuente, es posible
 
 **¿Qué proceso de integración continua usa innosoft-diplomas?**
 
-Nuestro equipo de desarrollo tiene configurada las herramientas de tal manera que al realizar un commit de código fuente dentro de nuestro repositorio de GitHub, independientemente cuando se realice, las herramientas **Travis-CI** y * Codacy comienzan a realizar una serie de operaciones internas que miden la correcta compilación, generación de entorno, cobertura del código fuente, complejidad, etc. 
+Nuestro equipo de desarrollo tiene configurada las herramientas de tal manera que al realizar un commit de código fuente dentro de nuestro repositorio de GitHub, independientemente cuando se realice, las herramientas **Travis-CI** y **Codacy** comienzan a realizar una serie de operaciones internas que miden la correcta compilación, generación de entorno, cobertura del código fuente, complejidad, etc. 
 
 Además de una amplia gama de métricas adicionales orientadas en cierto modo a proyecto de otra índole al nuestro pero que miden aspectos de la calidad con un nivel de detalle sorprendente y que genera una gran cantidad de información útil para analizar.
 
@@ -342,7 +342,7 @@ Como se ha mencionado anteriormente, dentro del entorno de innosoft-diplomas, te
 
 En primer lugar, pasamos a analizar la primera de ellas:
 
-Travis-CI, es un servicio de integración continúa alojado dentro de nuestro repositorio de GitHub, el cual tiene como objetivo crear y probar nuestro proyecto cada vez que se le ha ordenado, en nuestro caso, cada vez que se realiza un commit de código fuente.
+_**Travis-CI**_, es un servicio de integración continúa alojado dentro de nuestro repositorio de GitHub, el cual tiene como objetivo crear y probar nuestro proyecto cada vez que se le ha ordenado, en nuestro caso, cada vez que se realiza un commit de código fuente.
 
 Travis-Ci nos ofrece un amplio abanico de ventajas, pero si tenemos que destacar algunos, serían la automatización de tareas que antes realizábamos manualmente, por ejemplo, ejecución de tests (más adelante hablaremos de como se realizaban estas pruebas antes de utilizar Travis-CI) y sobre todo la ventaja de poder probar nuestra aplicación, junto con las librerías que requiere en múltiples configuraciones diferentes a la nuestra y sin necesidad de tener el sistema instalado localmente.
 
@@ -365,7 +365,7 @@ Travis-Ci nos proporciona además vistas sobre las configuraciones de la build q
 
 Podemos incluso ver, un historial con todas las requests que se han realizado a Travis-Ci y el estado de la build tras la ejecución de las operaciones. Nos aparece información tal como la rama donde se produjo, el tiempo desde que se realizó, el mensaje del commit, un identificador y el estado final de la build.
 
-En segundo lugar, tenemos Codacy, una herramienta que nos ayuda a analizar aspectos tales como la deuda técnica, la calidad, complejidad o cobertura de pruebas. Como se ha podido ver, ambas herramientas que el equipo de desarrollo utiliza se encuentran sincronizadas, de tal manera que dentro de la propia build de Travis-CI ya se comienzan a iniciar los procesos y operaciones de medición propios de Codacy.
+En segundo lugar, tenemos _**Codacy**_, una herramienta que nos ayuda a analizar aspectos tales como la deuda técnica, la calidad, complejidad o cobertura de pruebas. Como se ha podido ver, ambas herramientas que el equipo de desarrollo utiliza se encuentran sincronizadas, de tal manera que dentro de la propia build de Travis-CI ya se comienzan a iniciar los procesos y operaciones de medición propios de Codacy.
 
 Cuando accedemos al panel de Codacy tras realizar un commit de código fuente encontramos numerosas métricas entre las que se encuentran:
 
