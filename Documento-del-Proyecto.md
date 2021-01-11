@@ -369,7 +369,31 @@ En segundo lugar, tenemos _**Codacy**_, una herramienta que nos ayuda a analizar
 
 Cuando accedemos al panel de Codacy tras realizar un commit de código fuente encontramos numerosas métricas entre las que se encuentran:
 
+* En primer lugar, encontramos una gráfica similar a la que Zenhub genera y denomina Burndown, ya que indica las incidencias que se van completando dentro de cada milestone de desarrollo.
 
+* Podemos observar encima de esta grafica medidas generales tales como las incidencias extraídas del análisis del código (las cuales pueden ser de tipo estilo de código, seguridad, errores graves, rendimiento, compatibilidad o código no utilizado), complejidad del código, duplicación de código y cobertura de código.
+
+> * **Estilo de código**, son errores debido a malas identaciones del código, errores en las importaciones o meras incongruencias sin mayores importancias.
+> * **Seguridad**, son errores que afectan a la seguridad global del proyecto, normalmente están mas orientados a proyectos que hagan uso de la web o se desplieguen sobre la misma.
+> * **Errores graves**, son errores que afectan de manera negativa al proyecto y deben ser resueltos.
+> * **Rendimiento**, son errores que afectan al rendimiento de la aplicación, normalmente pueden surgir debido a la elevada complejidad de ciertas funciones.
+> * **Compatibilidad**, marca errores de compatibilidad con el entorno de desarrollo utilizado.
+> * **Código no utilizado**, son errores que indican que existen lineas de códigos de las cuales no se está verdaderamente haciendo uso y que por lo tanto no son útiles dentro del ámbito del proyecto.
+
+* Bajo al grafica obtenemos un informe mas detallado sobre las incidencias detectadas, donde se expone cuantas se han localizado y el tipo de cada una de ellas (cabe mencionar que la integridad del proyecto no se ve afectada en las incidencias de tipo estilo de código) y se expone un informe detallado de la cobertura del código realizado hasta el momento.
+
+* En cobertura de código encontramos tres categorías para la misma, las cuales son:
+
+> * **Without coverage**, indica aquellos archivos que no cuentan con cobertura por parte de las pruebas unitarias.
+> * **Not up to standars**, indica aquellos archivos que cuentan con cobertura por parte de las pruebas unitarias pero que no están adaptados a los cánones y estándares indicados por Codacy para la elaboración de pruebas unitarias.
+> * **Up to standars**, indica aquellos archivos cuentan con cobertura por parte de pruebas unitarias y además están realizados en base a los cánones y estándares indicados por Codacy para la elaboración de prueba unitarias.
+
+Además, obtenemos diversa información que puede ser útil para realizar un seguimiento del proyecto. En la ventana commits, al igual que en Travis-Ci obtenemos un listado de los últimos commits que se han analizado con información sobre los mismos.
+
+Una vista interesante aparece en Files, donde el proyecto se descompone por los archivos que lo conforman y se nos muestra información sobre las incidencias, duplicaciones, complejidad y cobertura de código de cada uno de ellos. Esta información es útil para localizar de una manera rápida errores que afecten a la integridad del proyecto o analizar que partes de nuestro proyecto cuenta con una complejidad mayor a reducir.
+En la vista de issues, aparecen la totalidad de las incidencias de código organizadas por la categoria que Codacy les atribuye y pueden ser localizadas exactamente.
+
+Para terminar, es importante comentar que la integración con Travis-Ci se realiza desde el apartado de Settings, donde mediante el uso de un token podemos conectar ambas plataformas y lograr integrarlas perfectamente de tal manera que cuando se realice un commit, se activen automáticamente los mecanismo de ambas herramientas y comiencen a realizar sus operaciones y mediciones.
 
 ***
 ### Gestión de liberaciones, despliegue y entregas
