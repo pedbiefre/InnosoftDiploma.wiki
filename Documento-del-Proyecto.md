@@ -317,6 +317,55 @@ En cualquier momento de este proceso, salvo a partir del paso 3, podría detecta
 
 ***
 ### Gestión de la construcción e integración continua (En progreso)
+
+Una parte fundamental del desarrollo de la aplicación InnoSoft Diplomas es la continua gestión que se hace de la integración continua cada vez que uno de los miembros del equipo añade un incremento funcional al conjunto total o bien a su respectiva rama.
+
+Desde el punto de vista técnico es fundamental **_garantizar la consistencia_** de estos cambios y son necesarios mecanismos que nos proporcionen cierta _**información sobre la integridad del proyecto**_ cada vez que estos cambios son añadidos. 
+
+Es por ello por lo que desde innosoft-diplomas hacemos uso de herramientas tales como **Travis-CI** o **Codacy **para llevar un control de la integridad del equipo y analizar una serie de métricas interesantes que nos aportan información útil y de valor para tener en cuenta en futuras correcciones, modificaciones o nuevas implementaciones de código.
+
+De esta manera, logramos que a partir de un commit de código fuente, es posible realizar de forma automática procesos tales como:
+* Comprobación de la compilación del código fuente.
+* Generación en cualquier entorno de trabajo (requiere la especifica configuración en las herramientas de integración continua)
+* Ejecución de pruebas automáticas (Aspecto muy interesante para el equipo de desarrollo).
+* Despliegue automático (Generación automática de ejecutable de despliegue local)
+
+**¿Qué proceso de integración continua usa innosoft-diplomas?**
+
+Nuestro equipo de desarrollo tiene configurada las herramientas de tal manera que al realizar un commit de código fuente dentro de nuestro repositorio de GitHub, independientemente cuando se realice, las herramientas **Travis-CI** y * Codacy comienzan a realizar una serie de operaciones internas que miden la correcta compilación, generación de entorno, cobertura del código fuente, complejidad, etc. 
+
+Además de una amplia gama de métricas adicionales orientadas en cierto modo a proyecto de otra índole al nuestro pero que miden aspectos de la calidad con un nivel de detalle sorprendente y que genera una gran cantidad de información útil para analizar.
+
+**¿Qué herramientas de integración continua dan soporte al proyecto innosoft-diplomas?**
+
+Como se ha mencionado anteriormente, dentro del entorno de innosoft-diplomas, tenemos configuradas dos herramientas que guían nuestro soporte de la integración continua, estas dos herramientas son **Travis-CI** y **Codacy**.
+
+En primer lugar, pasamos a analizar la primera de ellas:
+
+Travis-CI, es un servicio de integración continúa alojado dentro de nuestro repositorio de GitHub, el cual tiene como objetivo crear y probar nuestro proyecto cada vez que se le ha ordenado, en nuestro caso, cada vez que se realiza un commit de código fuente.
+
+Travis-Ci nos ofrece un amplio abanico de ventajas, pero si tenemos que destacar algunos, serían la automatización de tareas que antes realizábamos manualmente, por ejemplo, ejecución de tests (más adelante hablaremos de como se realizaban estas pruebas antes de utilizar Travis-CI) y sobre todo la ventaja de poder probar nuestra aplicación, junto con las librerías que requiere en múltiples configuraciones diferentes a la nuestra y sin necesidad de tener el sistema instalado localmente.
+
+Cuando se produce un push de código fuente hacia nuestro repositorio, Travis acciona sus mecanismos y comienza a realizar una serie de operaciones las cuales en su totalidad denomina Build, dentro de estas operaciones encontramos:
+
+> 1. Clonación de los últimos cambios del repositorio hacia su máquina virtual.
+> 2. Instalación del pip de Python (pip install -U pip) para la posterior instalación de los requisitos.
+> 3. Instalación de los requisitos del sistema (pip install -r requirements.txt)
+> 4. Instalación de las herramientas de medición de la cobertura del código (pip install coverage) y (pip install codacy-coverage).
+> 5. Ejecución de las pruebas unitarias del código fuente (python tests.py), siendo tests.py nuestro archivo donde se encuentran las actuales pruebas unitarias y que previamente teníamos que ejecutar manualmente, proceso que actualmente gracias a Travis-Ci se realiza automáticamente e incluso en menor tiempo.
+> 6. Ejecución de la cobertura del código, medida que aparece mejor mostrada en el panel de Codacy y que posteriormente comentaremos.
+
+Una vez terminado este conjunto de operaciones, Travis-Ci nos devuelve el resultado de estas (resultado de la Build), este puede ser de dos tipos:
+
+* **_Failed_**, seguido de un error especifico, indica que una o mas de una de las operaciones previas no se ha realizado correctamente y que, por lo tanto, la integridad del proyecto puede verse afectada por los últimos cambios que se han realizado.
+
+* _**Passed**_, este estado se indica mediante una línea de código en el terminal de Travis tal que: Done. Your build exited with 0. Con ello nuestra herramienta de integración continua nos indica que todas las operaciones se han realizado correctamente y que la integridad de nuestro proyecto no se ha visto mermada por los nuevos cambios que se han introducido.
+
+Travis-Ci nos proporciona además vistas sobre las configuraciones de la build que se han utilizado para la ejecución de las operaciones y el entorno virtual en el que se han desarrollado las mismas.
+
+Podemos incluso ver, un historial con todas las requests que se han realizado a Travis-Ci y el estado de la build tras la ejecución de las operaciones. Nos aparece información tal como la rama donde se produjo, el tiempo desde que se realizó, el mensaje del commit, un identificador y el estado final de la build.
+
+
 ***
 ### Gestión de liberaciones, despliegue y entregas
 ***
