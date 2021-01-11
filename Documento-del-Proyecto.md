@@ -1,7 +1,29 @@
 
 ***
 ## Resumen ejecutivo
-Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información:
+Este proyecto nace de la necesidad de la generación de diplomas para las jornadas Innosoft de la Escuela Técnica Superior de Informática, en Sevilla.
+
+La puesta en producción de la aplicación fue priorizada al inicio del proyecto, dado que se trató de dar soporte a las jornadas Innosoft 2020. Sin embargo, ahí no acabó el trabajo, a partir de la realización de las jornadas el proyecto se renovó y se pensó en cómo expandir y generalizar la aplicación.
+
+Se crearon Issues para distintas funcionalidades o generalizaciones con el fin de mejorar la aplicación para las jornadas Innosoft 2021 o incluso facilitar el uso de la aplicación para la generación de diplomas en otros eventos. Estas Issues se crearon pensando en que, si no fuera capaz finalizarlas, servirían como idea a un equipo que herede el proyecto en un futuro como guía de cómo ampliar el proyecto.
+
+Las principales funcionalidades de la aplicación desarrolladas son las siguientes:
+
+* Generación de diplomas automáticos, tanto de asistencia como de organización, para las jornadas Innosoft a partir del Excel generado desde Evidentia.
+* Generación de diplomas excepcionales para las jornadas Innosoft.
+* Personalización de los diplomas importando imagen de fondo, personalizando el texto, seleccionando distintas fuentes... etc
+* Envío de correos con los diplomas generados automáticamente a sus respectivos propietarios, para las jornadas Innosoft y según los datos que recoge el Excel de Evidentia.
+* Aplicación de escritorio utilizando Tkinter para el uso intuitivo de la aplicación.
+
+Todas estas funcionalidades han tenido un proceso para llegar a ser como son actualmente. A lo largo del desarrollo se han realizado refactorizaciones de código y generalizaciones para mejorar la usabilidad de la aplicación y reducir la complejidad cognitiva del código.
+
+Adicionalmente, se incorporó al proyecto el uso de Travis y Codacy, de manera que el código esté siendo probado y analizado cada vez que es modificado y compartido.
+
+A pesar de tener un comienzo accidentado, con el paso del tiempo se comenzó a utilizar la metodología GitFlow para una mejor diferenciación del estado del código en cada momento y en cada rama.
+
+El proyecto ha requerido la colaboración del equipo con el comité de Logística de las jornadas Innosoft 2020 para comprender el funcionamiento de Evidentia y poder crear una aplicación que se ajustase al uso real que se le pudiera dar.
+
+Para facilitar la herencia del proyecto a un futuro equipo de desarrollo, se ha preparado una guía de preparación del entorno de trabajo, así como manuales de usuario y comentarios en el código que expliquen lo más escuetamente posible, aunque sin dejar lugar a malinterpretaciones, lo que hace el mismo. Además, se han dejado abiertas algunas Issues que pueden utilizarse para ampliar el proyecto.
 
 ### Indicadores del proyecto
 
