@@ -365,6 +365,11 @@ Travis-Ci nos proporciona además vistas sobre las configuraciones de la build q
 
 Podemos incluso ver, un historial con todas las requests que se han realizado a Travis-Ci y el estado de la build tras la ejecución de las operaciones. Nos aparece información tal como la rama donde se produjo, el tiempo desde que se realizó, el mensaje del commit, un identificador y el estado final de la build.
 
+En segundo lugar, tenemos Codacy, una herramienta que nos ayuda a analizar aspectos tales como la deuda técnica, la calidad, complejidad o cobertura de pruebas. Como se ha podido ver, ambas herramientas que el equipo de desarrollo utiliza se encuentran sincronizadas, de tal manera que dentro de la propia build de Travis-CI ya se comienzan a iniciar los procesos y operaciones de medición propios de Codacy.
+
+Cuando accedemos al panel de Codacy tras realizar un commit de código fuente encontramos numerosas métricas entre las que se encuentran:
+
+
 
 ***
 ### Gestión de liberaciones, despliegue y entregas
