@@ -1,0 +1,1 @@
+Documentación necesaria para facilitar la herencia del proyecto InnoSoftDiplomas
