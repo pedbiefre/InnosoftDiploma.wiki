@@ -64,3 +64,30 @@ El objetivo principal de esta carpeta consiste en almacenar los archivos de exte
 En este archivo se gestionan los incrementos funcionales relacionados con la generación automática de diplomas, tanto de diplomas automáticos (BÁSICO o CUSTOM) como de diplomas de organizador.
 
 Encontramos en su interior las siguientes funciones.
+* _**formularioAutomaticoAsistencia()**_: Esta función llama al formulario en el cual podremos elegir entre realizar una generación básica o personalizada para los diplomas de asistencia.
+
+> _def generar()_: En función del tipo de diploma elegido (básico o custom) esta función hará las llamadas correspondientes a las funciones de generación de diplomas automático enviando (si procede) los parámetros propios de la personalización.
+
+> _def get_plantilla()_: Esta función es la encargada de seleccionar y guardar la plantilla seleccionada para realizar una generación de diplomas automáticos personalizados.
+
+* _**pdfAutomaticoAsistenciaCustom(nombre, apellidos, eventos_asistidos, horas_totales,textos)**_: Función encargada de la generación del diploma de asistencia Custom.
+
+* _**pdfAutomaticoAsistenciaBasico(nombre, apellidos,eventos_asistidos,horas_totales)**_: Función encargada de la generación del diploma de asistencia básico.
+
+* _**diplomasGeneradorAsistencia(control,textos)**_: Es en esta función donde se pide seleccionar el Excel con los datos de Evidentia y se hace produce la generación de diplomas a partir de los datos seleccionados
+
+* _**asistenciaAuxiliar(dataFrame,control,textos)**_: En esta función auxiliar se realiza un procesamiento de los datos extraídos, asegurando que son de los tipos requeridos para procesarlos, generar diplomas y descartando aquellos que no cumplen las restricciones definidas. Además de hacer llamada a las funciones que generan diplomas básicos o custom en función de nuestra selección en el formulario.
+
+* _**pdfAutomaticoOrganizador(nombre, apellidos,comite)**_: Función encargada de la generación del diploma de organizador.
+
+* _**diplomasGeneradorOrganizador()**_: En esta función es donde se pide seleccionar el Excel con los datos de Evidentia y se hace produce la generación de diplomas de organizador a partir de los datos seleccionados.
+
+* _**organizadorAuxiliar(dataFrame)**_: En esta función auxiliar se realiza un procesamiento de los datos extraídos, asegurando que son de los tipos requeridos para procesarlos y generar diplomas de organizador y descartando aquellos que no cumplen las restricciones definidas.
+
+> *_Todos los métodos de generación apuntan a las rutas especificas de almacenamiento dentro de la carpeta **Diplomas**._
+
+### diplomas_excepcional.py
+En este archivo se gestionan los mecanismos de generación de diplomas manuales (Extraordinarios, Ponentes, Organizador)
+
+
+
