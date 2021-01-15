@@ -87,7 +87,10 @@ Encontramos en su interior las siguientes funciones.
 > *_Todos los métodos de generación apuntan a las rutas especificas de almacenamiento dentro de la carpeta **Diplomas**._
 
 ### diplomas_excepcional.py
-En este archivo se gestionan los mecanismos de generación de diplomas manuales (Extraordinarios, Ponentes, Organizador)
+En este archivo se gestionan los mecanismos de generación de diplomas manuales (_**Extraordinarios**_, _**Ponentes**_, **_Organizador_**), la generación de estos tres tipos de diplomas se realiza únicamente con 2 funciones.
 
+* _**def diplomasExc(tipo, parametros)**_: En esta función se realiza la generación del diploma especial en función del tipo, en su interior ademas de hacer la llamada al metodo de procesado, se define la localización de cada uno de los parámetros del diploma en la ventana de Tkinter.
+
+* _**def processPDFExcepcional(nombre, apellidos,motivo,fecha,tipo, parametros)**_: Esta es la función de procesado de los diplomas manuales, en ella podremos encontrar los parámetros de personalización según el tipo de diploma (plantilla), la definición de la fuente a usar y los mecanismo de guardado y almacenamiento en las correspondientes carpeta.
 
 
