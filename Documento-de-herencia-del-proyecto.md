@@ -116,3 +116,13 @@ Este incremento funcional está compuesto por tres funciones principales.
 ### parámetros.py
 
 ### tests.py
+
+### muestras_pruebas
+
+### resouce
+
+### .travis.yml
+
+###InnosoftDiplomas.py
+
+# Futuras implementaciones para la aplicación Innosoft Diplomas.
