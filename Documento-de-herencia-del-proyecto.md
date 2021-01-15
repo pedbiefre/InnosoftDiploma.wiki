@@ -4,6 +4,12 @@ Desde el equipo de innosoft-diplomas 2020, queremos facilitar la posible **futur
 
 Es por ello que a continuación facilitamos de manera detallada **documentación** explicativa acerca de la **jerarquía del proyecto**, pondremos en contexto dónde pondrán **localizar los elementos y funciones** que accionan cada uno de los incrementos funcionales que el equipo de innosoft-diplomas 2020 realizó durante el curso 2020/2021 y además, expondremos una serie de **posibles futuras implementaciones** que podrían llegar a ser de bastante utilidad para que los herederos del proyecto establezcan una serie de objetivos sobre los cuales poder llegar a trabajar. 
 
+## Configuración del entorno de desarrollo.
+Para una correcta configuración de la aplicación y del entorno de desarrolo a utilizar, puede consultar en el siguiente enlace de la Documentación del Proyecto.
+
+https://github.com/pedbiefre/InnosoftDiploma/wiki/Documento-del-Proyecto#entorno-de-desarrollo
+
+
 # Jerarquía del proyecto
 
 En primer lugar nos gustaría analizar la actual estructura jerárquica del proyecto para así, poner en contexto y familiarizar a los futuros desarrolladores con el mismo. 
