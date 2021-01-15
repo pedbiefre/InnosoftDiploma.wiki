@@ -130,10 +130,23 @@ Se ha construido de tal manera que existen clases por tipo de diplomas, cada cla
 ### muestras_pruebas
 Esta carpeta se encuentra en estrecha relación con el archivo **tests.py**, pues es aquí donde se generan los archivos de extensión .xlsx a partir de los _**DataFrame**_ de _**pandas**_ requeridos por los casos de pruebas.
 
-### resouce
+### resource
+En esta carpeta encontramos los elementos de tipo _**recurso**_ tales como imágenes, plantillas o elementos de personalización (fuentes actualmente). Estos recursos se gestionan de manera ordenada mediante la creación de carpeta que contienen recursos similares.
+
+* **images**: Contiene las imágenes requeridas para la construcción de la aplicación así como las plantillas de los diferentes diplomas.
+* **fonts**: Contiene las posibles fuentes a seleccionar como parámetro de personalización.
 
 ### .travis.yml
+Este archivo es el _**script de construcción**_ de nuestra aplicación para sincronizarlo con las herramientas de integración continua que utilizamos. En nuestro caso _**Travis-CI**_ y _**Codacy**_.
 
-###InnosoftDiplomas.py
+> _Mirar documentación del Proyecto para más información sobre las herramientas de integración continua._
+
+### InnosoftDiplomas.py
+Este archivo es el archivo principal de la aplicación, en el se encuentra una única función _**ventana_principal()**_ donde se realiza la construcción de toda la interfaz de usuario de la aplicación haciendo uso de _**Tkinter**_, esta interfaz está compuesta por una raíz y un menú principal desde el cual se realiza la llamada a las correspondientes funciones de generación de diplomas.
+
+Este menú esta compuesto por las siguientes opciones (**DIPLOMAS AUTOMÁTICOS**, **DIPLOMAS EXTRAORDINARIOS**, **OPCIONES**, **ENVÍO DIPLOMAS POR CORREO** Y **SALIR**)
+
+Ademas de establecer la imagen de fondo de la aplicación.
 
 # Futuras implementaciones para la aplicación Innosoft Diplomas.
+
