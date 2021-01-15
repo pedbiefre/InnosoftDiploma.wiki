@@ -36,8 +36,8 @@ Actualmente el proyecto presenta la siguiente estructura:
 
 * **_muestras_pruebas_**
 > ↳ Diferentes archivos .xlsx
-* _old_ (carpeta con implementaciones obsoletas de diplomas extraordinarios y diplomas de ponente)
-* _resource_
+* _**old**_ (carpeta con implementaciones obsoletas de diplomas extraordinarios y diplomas de ponente)
+* _**resource**_
 > ↳ images
 
 > ↳ fonts
