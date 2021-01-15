@@ -13,33 +13,34 @@ Una de las prioridades que hemos seguido durante el desarrollo de InnoSoft Diplo
 Actualmente el proyecto presenta la siguiente estructura:
 
 * _Diplomas_
-> DiplomasAutomaticos
+> ↳ DiplomasAutomaticos
 
-> DiplomasExcepcionales
+> ↳ DiplomasExcepcionales
 
-> DiplomasOrganizadores
+> ↳ DiplomasOrganizadores
 
-> DiplomasPonentes
+> ↳ DiplomasPonentes
 
 * _innosoft_diplomas_
-> diplomas_automatico.py
+> ↳ diplomas_automatico.py
 
-> diplomas_excepcional.py
+> ↳ diplomas_excepcional.py
 
-> edición.py
+> ↳ edición.py
 
-> emails.py
+> ↳ emails.py
 
-> parámetros.py
+> ↳ parámetros.py
 
-> tests.py
+> ↳ tests.py
 
 * _muestras_pruebas_
-> Diferentes archivos .xlsx
+> ↳ Diferentes archivos .xlsx
 * _old_ (carpeta con implementaciones obsoletas de diplomas extraordinarios y diplomas de ponente)
 * _resource_
-> images
-> fonts
+> ↳ images
+
+> ↳ fonts
 * _.travis.yml_
 * _InnosoftDiplomas.py_
 * _requirements.txt_
@@ -55,3 +56,11 @@ En su interior encontramos 4 carpetas:
 2. **DiplomasExcepcionales**: Aquí se almacenarán los diplomas generados tras aplicar una Generación Manual de Diplomas Especiales (_**Extraordinarios**_)
 3. **DiplomasOrganizadores**: Aquí se almacenarán los generados tras aplicar una Generación Automática de Diplomas de Organizador o una Generación Manual de Diplomas Especiales (_**Organizador**_)
 4. **DiplomasPonentes**: Aquí se almacenarán los diplomas generados tras aplicar una Generación Manual de Diplomas Especiales (_**Ponentes**_)
+
+## innosoft_diplomas
+El objetivo principal de esta carpeta consiste en almacenar los archivos de extensión _*.py*_ que contienen el código fuente que gestiona los diversos incrementos funcionales, para mayor comprensión pasamos a analizar cada uno de ellos y a explicar qué contienen en su interior y a qué incremento funcional dan soporte.
+
+### diplomas_automáticos.py
+En este archivo se gestionan los incrementos funcionales relacionados con la generación automática de diplomas, tanto de diplomas automáticos (BÁSICO o CUSTOM) como de diplomas de organizador.
+
+Encontramos en su interior las siguientes funciones.
