@@ -339,7 +339,7 @@ El modo de uso de esta estructura desde que se comienza a trabajar hasta que se 
 En cualquier momento de este proceso, salvo a partir del paso 3, podría detectarse un error de gran magnitud en main o develop que requiriera de la creación de una rama hotfix para ser resuelto. En esta rama no solo se busca solucionar el error por el cual ha sido creada, sino que se estudian las posibles soluciones del mismo y se trazan posibles consecuencias que haya de aplicar cada solución, pudiendo generar estas errores de propagación, que deberán solucionarse también, de manera que la funcionalidad o funcionalidades a las que afectaba el error original terminen siendo completamente utilizables tal y como se estableció. Además, deberá comprobarse que la solución no cree nuevos conflictos con otras funcionalidades que tengan relación, directa o indirecta, con la funcionalidad del error original.
 
 ***
-### Gestión de la construcción e integración continua (En progreso)
+### Gestión de la construcción e integración continua
 
 Una parte fundamental del desarrollo de la aplicación InnoSoft Diplomas es la continua gestión que se hace de la integración continua cada vez que uno de los miembros del equipo añade un incremento funcional al conjunto total o bien a su respectiva rama.
 
