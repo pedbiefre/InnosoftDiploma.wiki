@@ -93,4 +93,26 @@ En este archivo se gestionan los mecanismos de generación de diplomas manuales 
 
 * _**def processPDFExcepcional(nombre, apellidos,motivo,fecha,tipo, parametros)**_: Esta es la función de procesado de los diplomas manuales, en ella podremos encontrar los parámetros de personalización según el tipo de diploma (plantilla), la definición de la fuente a usar y los mecanismo de guardado y almacenamiento en las correspondientes carpeta.
 
+### edición.py
+Archivo dedicado a la gestión de la personalización de fuentes para la generación de los diplomas manuales.
 
+* _**selecFuente(parametros)**_: Esta es la función utilizada para seleccionar fuentes (las cuales se deberán encontrar previamente en la carpeta **_/resource/fonts_**, que luego se utilizarán para la generación de los diplomas especiales.
+
+* _**actualizarParametros(parametros, fuente)**_: Esta función provoca la actualización del parámetro fuente apuntando a la seleccionada por el usuario.
+
+### emails.py
+En este archivo se encuentran las diferentes funciones que accionan los mecanismo de envío por correo automático de los diplomas de asistencias a los asistentes con correo almacenado en el Excel procedente de Evidentia.
+
+Este incremento funcional está compuesto por tres funciones principales.
+
+* _**sendEmails(username, password)**_: En esta función se produce la conexión SMTP con el servidor, se cifra la conexión y tras iniciar sesión (_login()_) se producen en bucle la generación y envío de los mensaje. Tras enviar todos los correos correctamente se nos muestra un mensaje de confirmación de envío.
+
+* _**peticionArchivo()**_: Esta función nos pide seleccionar el fichero con los datos de Evidentia para poder extraer la información.
+
+* _**login()**_: Esta función invoca a una ventana de Tkinter donde se deberá iniciar sesión con el usuario de correo desde el cual se enviarán los correos.
+
+> Dentro de este archivo encontramos tambien una serie de funciones auxiliares que comprueban el correcto tipo de los datos ademas de validadores sobre los elementos que se extraen de Evidentia (_nombresAuxiliar(nombres)_, _apellidosAuxiliar(apellidos)_, _usuarioAuxiliar(usuario)_, _passwordAuxiliar(password)_, _diplomaPDF(path)_, _validar_email_aux(email)_, _destinatariosAuxiliar(destinatarios)_)
+
+### parámetros.py
+
+### tests.py
