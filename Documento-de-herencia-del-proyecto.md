@@ -149,4 +149,16 @@ Este menú esta compuesto por las siguientes opciones (**DIPLOMAS AUTOMÁTICOS**
 Ademas de establecer la imagen de fondo de la aplicación.
 
 # Futuras implementaciones para la aplicación Innosoft Diplomas.
+Desde el equipo de innosoft-diplomas 2020, hemos pensado varias propuestas para que los futuros desarrolladores del proyecto tengan unas bases sobre las cuales empezar a desarrollar nuevas funcionalidades del proyecto, en concreto, estas funcionalidades se corresponden con ampliaciones de las ya presentes.
+Entre ellas proponemos:
+
+1. Personalización de los diplomas automáticos de organizador: Al igual que está presente en los diplomas de asistencias, sería recomendable contar con opciones de personalización (BÁSICO o CUSTOM) para generar este tipo de diplomas.
+
+2. Añadir la generación manual al formulario de personalización de los diplomas automáticos de organizador (1): Como se puede observar, los diplomas de organizador son los únicos tipos de diplomas que pueden ser generados de manera automática y manual. Por lo tanto sería útil condensar esta funcionalidad e incluirla junto con la generación de diploma BÁSICO o CUSTOM.
+
+3. Integración con Evidentia.
+
+4. Añadir más parámetros de personalización: Incluir entre los elementos de personalización colores para las fuentes o selección de sellos (firmas) para los diplomas.
+
+5. Vista previa de generación de diplomas manuales: Permitiría visualizar los diplomas manuales previamente a la generación final.
 
