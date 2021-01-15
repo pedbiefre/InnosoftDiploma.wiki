@@ -156,7 +156,8 @@ Para la implementación de la aplicación InnoSoft Diplomas, se han utilizado lo
 | Sistema Operativo | Python (version) |IDE|
 | ------------- | ------------- |------------- |
 | Windows 10| 3.8.5 / 3.8.6|Visual Studio Code|
-| Linux - Manjaro| 3.8.5 |Visual Studio Code|
+| Windows 10| 3.8.5 |PyCharm|
+| Linux - Manjaro| 3.8.5 |PyCharm|
 
 
 **Instalación de Python**
