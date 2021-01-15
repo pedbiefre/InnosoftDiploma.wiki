@@ -114,10 +114,21 @@ Este incremento funcional está compuesto por tres funciones principales.
 > Dentro de este archivo encontramos tambien una serie de funciones auxiliares que comprueban el correcto tipo de los datos ademas de validadores sobre los elementos que se extraen de Evidentia (_nombresAuxiliar(nombres)_, _apellidosAuxiliar(apellidos)_, _usuarioAuxiliar(usuario)_, _passwordAuxiliar(password)_, _diplomaPDF(path)_, _validar_email_aux(email)_, _destinatariosAuxiliar(destinatarios)_)
 
 ### parámetros.py
+En este archivo encontramos la construcción de una clase Parametros, la cual incluye los metodos **get** y **set** para los parámetros de personalización, actualmente solo se encuentra el parámetro de tipo fuente (_**get_fuente(self)**_, _**set_fuente(self,fuente**_) )
 
 ### tests.py
+En este archivo, el equipo de innosoft-diplomas ha construido 36 pruebas unitarias que comprueban el funcionamiento de elementos concretos de las funciones que gestionan la generación de diplomas automáticos y manuales (**diplomas_automaticos.py** y **diploma_excepcional.py**)
+
+Se ha construido de tal manera que existen clases por tipo de diplomas, cada clase contiene una serie de prueba que comprueban aspectos concretos de la generación un tipo de prueba especifico. Estas clases son:
+
+* _**class DiplomaAutomaticoTestCase(TestCase)**_
+* _**class DiplomasExcepcionalesTestCase(TestCase)**_
+* _**class EmailsTestCase(TestCase)**_
+
+> Para los casos de prueba es necesario generar objetos excel a partir de _**Dataframe**_ de _**pandas**_(esto se hace con el objetivo de crear ficheros de pruebas con datos erróneos y comprobar el correcto funcionamiento de nuestras herramientas de filtrado)
 
 ### muestras_pruebas
+Esta carpeta se encuentra en estrecha relación con el archivo **tests.py**, pues es aquí donde se generan los archivos de extensión .xlsx a partir de los _**DataFrame**_ de _**pandas**_ requeridos por los casos de pruebas.
 
 ### resouce
 
