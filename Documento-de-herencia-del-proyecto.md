@@ -12,7 +12,7 @@ Una de las prioridades que hemos seguido durante el desarrollo de InnoSoft Diplo
 
 Actualmente el proyecto presenta la siguiente estructura:
 
-* _Diplomas_
+* **_Diplomas_**
 > ↳ DiplomasAutomaticos
 
 > ↳ DiplomasExcepcionales
@@ -21,7 +21,7 @@ Actualmente el proyecto presenta la siguiente estructura:
 
 > ↳ DiplomasPonentes
 
-* _innosoft_diplomas_
+* **_innosoft_diplomas_**
 > ↳ diplomas_automatico.py
 
 > ↳ diplomas_excepcional.py
@@ -34,17 +34,17 @@ Actualmente el proyecto presenta la siguiente estructura:
 
 > ↳ tests.py
 
-* _muestras_pruebas_
+* **_muestras_pruebas_**
 > ↳ Diferentes archivos .xlsx
 * _old_ (carpeta con implementaciones obsoletas de diplomas extraordinarios y diplomas de ponente)
 * _resource_
 > ↳ images
 
 > ↳ fonts
-* _.travis.yml_
-* _InnosoftDiplomas.py_
-* _requirements.txt_
-* _README.md_
+* _**.travis.yml**_
+* _**InnosoftDiplomas.py**_
+* _**requirements.txt**_
+* _**README.md**_
 
 Pasamos por tanto a analizar cada una de las carpetas de esta jerarquía:
 
