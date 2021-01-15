@@ -1,4 +1,4 @@
-# Nombre del proyecto, por ejemplo: innosoft-diplomas
+# Nombre del proyecto: innosoft-diplomas
 * Grupo 2 
 * Curso escolar: 2020/2021
 * Asignatura: Evolución y gestión de la configuración
@@ -6,13 +6,13 @@
 
 ***
 
-## Miembros del grupo (en orden alfabético según apellido):
-* [Biedma Fresno, Pedro](https://github.com/pedbiefre)
-* [Merino Verde, Enrique](https://github.com/enrmerver)
+## Miembros del grupo:
 * [Alé Palacios, Francisco](https://github.com/fraalepal)
-* [Yanes Ariza, Miguel](https://github.com/migyanari)
-* [Losada Ostos, Guillermo](https://github.com/guilosost-us)
+* [Biedma Fresno, Pedro](https://github.com/pedbiefre)
 * [Gata Fernández, José Manuel](https://github.com/josgatfer)
+* [Losada Ostos, Guillermo](https://github.com/guilosost-us)
+* [Merino Verde, Enrique](https://github.com/enrmerver)
+* [Yanes Ariza, Miguel](https://github.com/migyanari)
 
 ***
 
