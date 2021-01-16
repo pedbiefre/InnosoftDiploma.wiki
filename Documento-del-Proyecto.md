@@ -440,7 +440,7 @@ El equipo innosoft-diplomas 2020 extrae como **aspectos positivos** los siguient
 
 * El conocer la construcción e implementación de herramientas de _**integración continua**_ tales como **Travis-CI** o **Codacy** en nuestro proyecto nos ha proporcionado una nueva visión de la calidad dentro de los proyectos informáticos. Concluimos que estos conocimientos serán de gran utilidad y validez en nuestros futuros proyectos personales y profesionales.
 
-* Analizando la coordinación como grupo, concluimos que la aplicación de **pair-programming** (_o Programación en Pareja requiere que dos programadores participen en un esfuerzo combinado de desarrollo en un sitio de trabajo._) ha aumentado notablemente la productividad de los miembros del equipo y a pesar de que cada miembro tiene asignado su incremento funcional, todos y cada uno han aportado en el resto de las funcionalidades siempre que ha sido necesaria ayuda.
+* Analizando la coordinación como grupo, concluimos que la aplicación de **pair-programming** (_o Programación en Pareja requiere que dos programadores participen en un esfuerzo combinado de desarrollo._) ha aumentado notablemente la productividad de los miembros del equipo y a pesar de que cada miembro tiene asignado su incremento funcional, todos y cada uno han aportado en el resto de las funcionalidades siempre que ha sido necesaria ayuda.
 
 En cuanto a _**trabajo futuro**_ , creemos que la aplicación InnoSoft Diplomas puede expandirse aún más, por ello a pesar de que actualmente se pueda dar soporte a los aspectos básicos de asistencia de las **_Jornadas InnoSoft 2021_**, animamos a los futuros alumnos a continuar con el desarrollo de la aplicación para que así conozcan de primera mano las ventajas que se han expuesto anteriormente.
 
