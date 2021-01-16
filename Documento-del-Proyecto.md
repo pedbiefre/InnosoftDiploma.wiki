@@ -431,6 +431,33 @@ Para la gestión de liberaciones, el proceso de gestión de las ramas del reposi
 5. Comprobación manual de que el exe se ha generado correctamente y paso de la release del estado "borrador" a publicada, en caso de que todo vaya bien.
 6. Merge de la rama release a main y a develop.
 
+La licencia que se ha aplicado a InnosoftDiplomas es GNU versión 3. Esta licencia permite:
+* Uso comercial de la aplicación. Se permite que este material y sus derivados puedan ser usados con propósitos comerciales.
+* Distribución. Se permite que el material bajo esta licencia sea distribuido.
+* Modificación. Se permite que el material bajo esta licencia pueda ser modificado.
+* Uso privado. La aplicación podrá ser modificada y utilizada en privado.
+
+Esta licencia tiene las siguientes condiciones de uso:
+* El código fuente debe estar disponible cuando se distribuya el material bajo esta licencia.
+* Aviso de licencia y copyright. Un aviso de la licencia y del copyright deberá ser incluido junto con el material distribuido.
+* Misma licencia. Las modificaciones del material bajo esta licencia deberán ser liberados junto con esta misma licencia. En algunos casos, podría usarse una licencia similar o relacionada con esta.
+* Los cambios realizados al material bajo esta licencia deberán estar documentados.
+
+Esta licencia tiene las siguientes limitaciones:
+* Esta licencia tiene una limitación de responsabilidad.
+* Garantía. Esta licencia establece explícitamente que no provee de ninguna garantía.
+
+Se ha escogido esta licencia por ser copyleft, lo que permite la personalización del código y la distribución del mismo y de modificaciones de otros usuarios, obligando a que todo el material modificado distribuido sea documentado y posea la misma licencia, para que esto permitiera, si llegase el caso, que se formase una comunidad de desarrolladores entorno a la generación de diplomas para eventos.
+
+InnosoftDiplomas es, desde su inicio, una **aplicación de escritorio**. Es por esto que la realización del despliegue no se ha hecho en la nube en plataformas como Heroku o Docker, sino que se ha pensado en un despliegue en local, generalizado para llegar al máximo posible de usuarios, sin importar su sistema. En un principio, se intentó realizar el empaquetamiento de la aplicación mediante [Snapcraft](https://snapcraft.io/) pero, dado el limitado conocimiento del equipo acerca de esta tecnología y la dificultad que suponía la recopilación de información acerca de esto, finalmente se decidió generar la aplicación automáticamente en formato **_"exe"_**.
+
+Para llegar a conseguir esto, se recabó información acerca de la posibilidad de generar un archivo ejecutable automáticamente con el push a GitHub. Esta búsqueda se centró en la utilización de Travis para ello, dado que es una tecnología que ya estaba implementada en el proyecto. Se encontró una guía para la generación de archivos ejecutables integrada con Travis y GitHub, de manera que éste se subiera en una release que, según se quisiera, podría ser publicada directamente o ser un borrador que debiera verificar un desarrollador primero. Para esto se requería hacer uso de la librería PyInstaller, que requiere de un archivo _**"InnosoftDiplomas.spec"**_ que especifique las características del ejecutable a crear, además de la modificación del archivo _**travis.yml**_ para la correcta generación y subida del archivo en una release. El siguiente enlace es el que se utilizó para llevar a cabo la [generación automática del exe con una release utilizando Travis](https://ruszkow.ski/posts/2019-10-21-travis-+-pyinstaller-+-github-releases/).
+
+Por último, respecto al **ejecutable**, cabe destacar que es **necesaria la descarga del código correspondiente a la release** para la que fue generado y colocarlo en el directorio raíz del mismo. El ejecutable necesita algunos resources que no se han logrado empaquetar por completo en el .exe y que sin ellos, tan sólo se abrirá una consola de Windows en negro, que se cerraría tras unos segundos.
+
+Para la gestión de entregas del proyecto, el equipo se ha enfocado mayoritariamente en la generación de **releases funcionales**. Es decir, llegado un Milestone, el equipo comprobaba los issues que se habían previsto hacer para el **Milestone** y su implementación en el proyecto.
+Se comprobaba, principalmente, el estado del proyecto en su rama develop, para la realización de una **release**. Para ello, se accionaban los mecanismos anteriormente mencionados para la preparación y liberación de una nueva versión de la aplicación. Adicionalmente, si el Milestone lo precisaba, el equipo desarrollaba y preparaba tanto la documentación como los vídeos requeridos para la entrega, una vez la versión nueva de la aplicación estaba liberada.
+
 El equipo ha acordado la utilización de un etiquetado semántico de la siguiente forma:
 > X.Y.Z, donde diferenciamos:
 > * X: Versión mayor del producto, incrementa con el agregado de nuevas funcionalidades probadas.
