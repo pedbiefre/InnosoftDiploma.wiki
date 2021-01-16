@@ -5,7 +5,7 @@ Este proyecto nace de la necesidad de la generación de diplomas para las jornad
 
 La puesta en producción de la aplicación fue priorizada al inicio del proyecto, dado que se trató de dar soporte a las jornadas Innosoft 2020. Sin embargo, ahí no acabó el trabajo, a partir de la realización de las jornadas el proyecto se renovó y se pensó en cómo expandir y generalizar la aplicación.
 
-Se crearon Issues para distintas funcionalidades o generalizaciones con el fin de mejorar la aplicación para las jornadas Innosoft 2021 o incluso facilitar el uso de la aplicación para la generación de diplomas en otros eventos. Estas Issues se crearon pensando en que, si no fuera capaz finalizarlas, servirían como idea a un equipo que herede el proyecto en un futuro como guía de cómo ampliar el proyecto.
+Se crearon Issues para distintas funcionalidades o generalizaciones con el fin de mejorar la aplicación para las jornadas Innosoft 2021 e incluso facilitar el uso de la aplicación para la generación de diplomas en otros eventos. Estas Issues se crearon pensando en que, si no fuera posible finalizarlas, servirían como idea a un equipo que herede el proyecto en un futuro como guía de cómo ampliar el proyecto.
 
 Las principales funcionalidades de la aplicación desarrolladas son las siguientes:
 
@@ -420,6 +420,25 @@ Para terminar, es importante comentar que la integración con Travis-Ci se reali
 
 ***
 ### Gestión de liberaciones, despliegue y entregas
+
+Las liberaciones, o releases, de la aplicación InnosoftDiplomas se generan cuando el equipo pone en común los cambios que se han realizado desde la última y se decide si se han producido suficientes cambios en el código como para realizar una. Estas reuniones para la puesta en común de cambios realizados se realizan periódicamente y en ellas se expone el avance del proyecto en cada issue establecida. 
+
+Para la gestión de liberaciones, el proceso de gestión de las ramas del repositorio es de la siguiente manera:
+1. Una vez se han desarrollado las funcionalidades y están en develop, se crea una rama release con la versión que vaya a generarse de la aplicación.
+2. Se comprueba que todas las funcionalidades están bien integradas y que no haya errores, lanzando pruebas de regresión y probando a mano la aplicación.
+3.  Se implementan soluciones a todos los errores encontrados y se añade o actualiza la documentación que lo requiera, por ejemplo, el README.
+4. Se crea la Tag de Git con la versión en cuestión de la liberación y se realiza el push de la rama para iniciar el mecanismo automático de la generación de la release. Travis utiliza la librería pyinstaller para generar un .exe que se sube a la release.
+5. Comprobación manual de que el exe se ha generado correctamente y paso de la release del estado "borrador" a publicada, en caso de que todo vaya bien.
+6. Merge de la rama release a main y a develop.
+
+El equipo ha acordado la utilización de un etiquetado semántico de la siguiente forma:
+> X.Y.Z, donde diferenciamos:
+> * X: Versión mayor del producto, incrementa con el agregado de nuevas funcionalidades probadas.
+> * Y: Versión menor del producto, incrementa cuando se incluyen algunos arreglos mayores a la aplicación o variaciones de las funcionalidades ya creadas.
+> * Z: Versión de corrección de errores, incrementa cuando se aplican soluciones a errores que en conjunto son suficientes como para crear una nueva release. Suele ser incrementada tras la finalización de una rama hotfix.
+
+Este etiquetado sigue una jerarquía en la cual, si una de las versiones superiores incrementa, el resto vuelve a ser 0. Como se ha explicado anteriormente, la jerarquía utilizada va en orden de izquierda a derecha, siendo X la versión más importante del producto y Z la que menos cambios introduciría. Siguiendo este esquema, una vez X se incrementase, tanto Y como Z pasarían a ser 0 de nuevo. Sin embargo, si Y incrementase, X mantendría su versión, mientras que Z pasaría a ser 0. Sucedería distinto con Z, que al ser incrementada, no provoca el reinicio de ningún otro contador de versiones.
+
 ***
 ### Ejercicio de propuesta de cambio
 ***
