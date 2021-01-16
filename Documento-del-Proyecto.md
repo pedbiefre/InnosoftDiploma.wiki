@@ -425,4 +425,29 @@ Para terminar, es importante comentar que la integración con Travis-Ci se reali
 ***
 ### Conclusiones y trabajo futuro
 
+El equipo innosoft-diplomas 2020 extrae como **aspectos positivos** los siguientes puntos.
+* Gracias al desarrollo de un proyecto de tipo “**innosoft**” hemos podido ampliar nuestro abanico de conocimientos y tecnologías un poco más, ya que hemos podido conocer una nueva rama de desarrollo que hasta ahora no habíamos explorado durante el transcurso del grado como es el **desarrollo de aplicaciones de escritorio**.
+
+* Todo ello haciendo uso de una tecnología puntera como es **Python** y experimentando las infinitas vías y posibilidades de desarrollo que ofrece el uso de sus **_librerías_**.
+
+* En lo que refiere al desarrollo de una aplicación de escritorio, hemos de concluir que **Tkinter**, la herramienta usada por el equipo de desarrollo para elaborar esta tarea ofrece una solución muy competitiva para el desarrollo de este tipo de software haciendo uso de Python.
+
+* El coordinarnos con el **_comité de logística_** y el proponer un producto mínimo viable para las _**Jornadas InnoSoft 2020**_, ha sido un reto muy similar a trabajar con un cliente real, ya que hemos intentado cumplir satisfactoriamente y dentro del plazo con los requisitos de este proyecto.
+
+* En cuanto a la _**gestión de las incidencias**_ , el equipo coincide que la extensión de **Zenhub** ha facilitado notablemente esta tarea, esto sumado al conocimiento previo de la herramienta ha logrado que se haya gestionado correcta y eficientemente las incidencias del proyecto.
+
+* La _**gestión del código fuente**_ ha sido una prioridad a la hora de desarrollar las funcionalidades. El mantenimiento de las ramas principales y las _releases_ con el correcto versionado y actualización han sido fundamentales en las fases finales del proyecto.
+
+* El conocer la construcción e implementación de herramientas de _**integración continua**_ tales como **Travis-CI** o **Codacy** en nuestro proyecto nos ha proporcionado una nueva visión de la calidad dentro de los proyectos informáticos. Concluimos que estos conocimientos serán de gran utilidad y validez en nuestros futuros proyectos personales y profesionales.
+
+* Analizando la coordinación como grupo, concluimos que la aplicación de **pair-programming** (_o Programación en Pareja requiere que dos programadores participen en un esfuerzo combinado de desarrollo en un sitio de trabajo._) ha aumentado notablemente la productividad de los miembros del equipo y a pesar de que cada miembro tiene asignado su incremento funcional, todos y cada uno han aportado en el resto de las funcionalidades siempre que ha sido necesaria ayuda.
+
+En cuanto a _**trabajo futuro**_ , creemos que la aplicación InnoSoft Diplomas puede expandirse aún más, por ello a pesar de que actualmente se pueda dar soporte a los aspectos básicos de asistencia de las **_Jornadas InnoSoft 2021_**, animamos a los futuros alumnos a continuar con el desarrollo de la aplicación para que así conozcan de primera mano las ventajas que se han expuesto anteriormente.
+
+Por ello, hemos querido dedicar un apartado dentro de esta Wiki a explicar detalladamente nuestro proyecto y así activar un sencillo mecanismo de **herencia** de este con los futuros desarrolladores.
+
+Haciendo click en este enlace podrá acceder a la página de **Documento de Herencia de Proyecto.**
+
+https://github.com/pedbiefre/InnosoftDiploma/wiki/Documento-de-herencia-del-proyecto 
+
 
