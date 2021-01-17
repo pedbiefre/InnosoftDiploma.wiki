@@ -29,17 +29,17 @@ Para facilitar la herencia del proyecto a un futuro equipo de desarrollo, se ha 
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Alé Palacios, Francisco  | HORAS  | 14 | 250 | 6| 6|Generación de diplomas automáticos de organizador|
-| Biedma Fresno, Pedro  | HORAS    | C | LOC| TESTS| ISSUES|Personalización de diplomas automáticos de asistencia (básico y custom)|
-| Gata Fernández, José Manuel  | HORAS    | 14 | 453| 6| 6|Generación de diplomas automáticos de asistencia|
-| Losada Ostos, Guillermo  | HORAS    | C | LOC| TESTS| ISSUES|Envió automático de diplomas |
-| Merino Verde, Enrique  |HORAS    | C | LOC| TESTS| ISSUES|Generación de diplomas extraordinarios|
-| Yanes Ariza, Miguel  | HORAS    | C | LOC| TESTS| ISSUES|Creación de la aplicación de escritorio|
+| Alé Palacios, Francisco  | 55 | 15 | 330 | 6 | 9 |Generación de diplomas automáticos de organizador|
+| Biedma Fresno, Pedro  | 55 | 20 | 316 | 6 | 12 |Personalización de diplomas automáticos de asistencia (básico y custom)|
+| Gata Fernández, José Manuel  | 55 | 18 | 532 | 6 | 8 |Generación de diplomas automáticos de asistencia|
+| Losada Ostos, Guillermo  | 55 | 6 | 426 | 6 | 8 |Envió automático de diplomas |
+| Merino Verde, Enrique  |55 | 15 | 1186 | 6 | 11 |Generación de diplomas extraordinarios|
+| Yanes Ariza, Miguel  | 55 | 11 | 705 | 6 | 9 |Creación de la aplicación de escritorio|
 
-A continuación se muestran las evidencias que corroboran los datos expuestos anteriormente en la tabla.
+A continuación se muestran las evidencias que corroboran los datos expuestos anteriormente en la tabla. Las horas empleadas son aproximaciones, dado que no se han contabilizado.
 
-INSERTAR IMAGENES
-
+![Contribuciones](https://cdn.discordapp.com/attachments/527854315159945226/800311330795946034/unknown.png)
+![Issues](https://cdn.discordapp.com/attachments/527854315159945226/800313987131506709/unknown.png)
 ### Integración con otros equipos
 No se aplica a innosoft-diplomas
 ***
