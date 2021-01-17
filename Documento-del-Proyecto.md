@@ -29,12 +29,12 @@ Para facilitar la herencia del proyecto a un futuro equipo de desarrollo, se ha 
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Alé Palacios, Francisco  | 55 | 15 | 330 | 6 | 9 |Generación de diplomas automáticos de organizador|
-| Biedma Fresno, Pedro  | 55 | 20 | 316 | 6 | 12 |Personalización de diplomas automáticos de asistencia (básico y custom)|
-| Gata Fernández, José Manuel  | 55 | 18 | 532 | 6 | 8 |Generación de diplomas automáticos de asistencia|
-| Losada Ostos, Guillermo  | 55 | 6 | 426 | 6 | 8 |Envió automático de diplomas |
-| Merino Verde, Enrique  |55 | 15 | 1186 | 6 | 11 |Generación de diplomas extraordinarios|
-| Yanes Ariza, Miguel  | 55 | 11 | 705 | 6 | 9 |Creación de la aplicación de escritorio|
+| Alé Palacios, Francisco  | 60| 15 | 330 | 6 | 9 |Generación de diplomas automáticos de organizador|
+| Biedma Fresno, Pedro  | 60| 20 | 316 | 6 | 12 |Personalización de diplomas automáticos de asistencia (básico y custom)|
+| Gata Fernández, José Manuel  | 60| 18 | 532 | 6 | 8 |Generación de diplomas automáticos de asistencia|
+| Losada Ostos, Guillermo  | 60| 6 | 426 | 6 | 8 |Envió automático de diplomas |
+| Merino Verde, Enrique  |60| 15 | 1186 | 6 | 11 |Generación de diplomas extraordinarios|
+| Yanes Ariza, Miguel  | 60| 11 | 705 | 6 | 9 |Creación de la aplicación de escritorio|
 
 A continuación se muestran las evidencias que corroboran los datos expuestos anteriormente en la tabla. Las horas empleadas son aproximaciones, dado que no se han contabilizado.
 
