@@ -51,7 +51,7 @@
 ### ACTA 2020-03
 * Asistentes: José Manuel Gata Fernández, Francisco Alé Palacios, Pedro Biedma Fresno, Miguel Yanes Ariza, Guillermo Losada Ostos, Enrique Merino Verde
 * Acuerdos tomados:
-  * Acuerdo 2020-03-01: Tras la reunión con el Comité de Logística, se acuerda que la aplicación será desarrollada para escritorio y constará de una parte de generación manual de diplomas y otra de generación automática.
+  * Acuerdo 2020-03-01: Tras la reunión con el Comité de Logística, se acuerda que la aplicación será desarrollada para escritorio y constará de una parte de generación manual de diplomas y otra de generación automática utilizando el Excel generado mediante la herramienta de exportación de Evidentia.
 
 ### ACTA 2020-04
 * Asistentes: Pedro Biedma Fresno, Miguel Yanes Ariza, Enrique Merino Verde
@@ -61,4 +61,4 @@
 ### ACTA 2020-05
 * Asistentes: José Manuel Gata Fernández, Francisco Alé Palacios, Pedro Biedma Fresno, Miguel Yanes Ariza, Guillermo Losada Ostos, Enrique Merino Verde
 * Acuerdos tomados:
-  * Acuerdo 2020-05-01: Tras la revisión del Milestone M2, se acuerda con el tutor, David Benavides, que el despliegue se realizará generando un archivo ejecutable en formato ".exe" y se investigará la posibilidad de realizar empaquetado haciendo uso de SnapCraft.
+  * Acuerdo 2020-05-01: Tras la revisión del Milestone M2, se acuerda con el tutor, David Benavides, que el despliegue se realizará generando un archivo ejecutable en formato ".exe" intentando hacer uso de Travis y se investigará la posibilidad de realizar empaquetado haciendo uso de SnapCraft.
