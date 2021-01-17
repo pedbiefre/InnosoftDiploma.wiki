@@ -484,7 +484,7 @@ En primer lugar, cuando el equipo de desarrollo recibe la incidencia, se reúne 
 
 * Clonación del repositorio `git clone https://github.com/pedbiefre/InnosoftDiploma.git`
 * Creación de una rama para la nueva funcionalidad `git branch nombreRamaFuncionalidad`
-* Cambio hacia la rama creada _git switch nombreRamaFuncionalidad_
+* Cambio hacia la rama creada `git switch nombreRamaFuncionalidad`
 * Implementación de la solución.
 
 5. Tras implementar los cambios, se realiza una subida de los mismo hacia el repositorio.
