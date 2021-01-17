@@ -468,7 +468,47 @@ Este etiquetado sigue una jerarquía en la cual, si una de las versiones superio
 
 ***
 ### Ejercicio de propuesta de cambio
-***
+
+Es esta sección se pasa a analizar como el equipo de innosoft-diplomas, aborda la gestión de un cambio dentro de todo el proceso de la evolución y gestión de la configuración. Este manual se realizará proponiendo una nueva funcionalidad genérica, la cual puede ser sustituida por cualquier tipo de cambio.
+
+A lo largo del desarrollo de esta guía llamaremos a esta funcionalidad “NuevaFuncionalidad”.
+En primer lugar, cuando el equipo de desarrollo recibe la incidencia, se reúne y la analiza para comprobar su dimensión y gestionarla. Si esta incidencia es de alta dimensión, se divide en otras mas pequeñas. Si es abordable por uno de los subequipos de trabajo, se sigue el siguiente proceso.
+
+1. Creación de la incidencia dentro de Zenhub, dentro de la incidencia se especifica un nombre (_“NuevaFuncionalidad”_) y una descripcion detallada del objetivo de la incidencia. A su vez se le otorga una **_Label_** (descriptiva del tipo de funcionalidad que sea), una **_Asignación_** a los miembros del equipo encargado de solventar dicha incidencia (_Por ejemplo Miembro1 y Miembro2_), el **_Milestone_** en el que se desarrollará dicha funcionalidad.
+
+2. El conjunto de miembros del equipo incorpora la incidencia al Milestone actual, moviendo la misma desde **New** a **Sprint Backlog** (_tablero de Zenhub_)
+
+3. En tercer lugar, uno de los miembros asignados a la incidencia, _por ejemplo Miembro1_ mueve la incidencia en los paneles de _Projects_ y _Zenhub_ desde **To Do o Sprint Backlog** hacia **In Progress**
+
+4. Como hemos definido anteriormente, el equipo de desarrollo hace uso de la técnica **_pair-programming_** por lo que uno de los miembros asignados (_Miembro 2_) realizará la siguiente gestión del código fuente.
+
+* Clonación del repositorio `git clone https://github.com/pedbiefre/InnosoftDiploma.git`
+* Creación de una rama para la nueva funcionalidad `git branch nombreRamaFuncionalidad`
+* Cambio hacia la rama creada _git switch nombreRamaFuncionalidad_
+* Implementación de la solución.
+
+5. Tras implementar los cambios, se realiza una subida de los mismo hacia el repositorio.
+* Añade todos los ficheros cambiados `git add .`
+* Realiza el commit de los mismos indicando un mensaje descriptivo `git commit -am “mensaje descriptivo”`
+* Los sube al repositorio `git push`
+
+6. El miembro del equipo que está realizando pair-programming mueve la incidencia desde **In Progress** hasta **Review/QA** donde realizará una revisión del trabajo del compañero.
+* Clonación del repositorio `git clone https://github.com/pedbiefre/InnosoftDiploma.git`
+* Cambio a la rama de trabajo `git switch nombreRamaFuncionalidad`
+* Comprobación del correcto funcionamiento.
+
+7. Tras comprobar el correcto funcionamiento, se realiza una petición **_merge pull request_**, si existen incongruencias serán resueltas y cuando la compatibilidad de GitHub marque un estado de aceptación se realizará el merge con la rama de develop.
+
+8. El realizar este proceso acciona las herramientas de integración continua (**Travis-CI** y **Codacy**) y se iniciarán los procesos marcados en el script de construcción. Una vez terminado, Travis-CI nos devolverá la correcta ejecución del script (que incluye las pruebas del código fuente) y Codacy nos devolverá un informe con las métricas de calidad correspondientes.
+
+9. Si los cambios se han implementado correctamente, el “Miembro1” mueve la incidencia desde **Review/QA** hasta **Done** (Permanecerá aquí hasta que se considere terminada por completo, momento en el que se pasará a **Closed**). Si no se han realizado una solución apropiada el Miembro1 vuelve a ejecutar el paso (5).
+
+10. Una vez integrado todo correctamente en develop, si la issue contiene suficiente como para considerarse un incremento funcional, hacer merge a main mediante una **_merge pull request_** gestionada como en el paso (7).
+
+11. Este proceso acciona de nuevo las herramientas de integración continua tal como se indica en el paso (8)
+
+12. Por último, se comprueba el correcto funcionamiento de la aplicación al completo con la funcionalidad “NuevaFuncionalidad” presente.
+
 ### Conclusiones y trabajo futuro
 
 El equipo innosoft-diplomas 2020 extrae como **aspectos positivos** los siguientes puntos.
