@@ -472,9 +472,9 @@ Este etiquetado sigue una jerarquía en la cual, si una de las versiones superio
 Es esta sección se pasa a analizar como el equipo de innosoft-diplomas, aborda la gestión de un cambio dentro de todo el proceso de la evolución y gestión de la configuración. Este manual se realizará proponiendo una nueva funcionalidad genérica, la cual puede ser sustituida por cualquier tipo de cambio.
 
 A lo largo del desarrollo de esta guía llamaremos a esta funcionalidad “NuevaFuncionalidad”.
-En primer lugar, cuando el equipo de desarrollo recibe la incidencia, se reúne y la analiza para comprobar su dimensión y gestionarla. Si esta incidencia es de alta dimensión, se divide en otras mas pequeñas. Si es abordable por uno de los subequipos de trabajo, se sigue el siguiente proceso.
+En primer lugar, cuando el equipo de desarrollo recibe la incidencia, se reúne y la analiza para comprobar su dimensión y gestionarla. Si esta incidencia es de alta dimensión, se divide en otras mas pequeñas. Si es abordable por uno de los subequipos de trabajo, se sigue el siguiente proceso:
 
-1. Creación de la incidencia dentro de Zenhub, dentro de la incidencia se especifica un nombre (_“NuevaFuncionalidad”_) y una descripcion detallada del objetivo de la incidencia. A su vez se le otorga una **_Label_** (descriptiva del tipo de funcionalidad que sea), una **_Asignación_** a los miembros del equipo encargado de solventar dicha incidencia (_Por ejemplo Miembro1 y Miembro2_), el **_Milestone_** en el que se desarrollará dicha funcionalidad.
+1. Creación de la incidencia dentro de Zenhub, dentro de la incidencia se especifica un nombre (_“NuevaFuncionalidad”_) y una descripción detallada del objetivo de la incidencia. A su vez se le otorga una **_Label_** (descriptiva del tipo de funcionalidad que sea), una **_Asignación_** a los miembros del equipo encargado de solventar dicha incidencia (_Por ejemplo Miembro1 y Miembro2_), el **_Milestone_** en el que se desarrollará dicha funcionalidad.
 
 2. El conjunto de miembros del equipo incorpora la incidencia al Milestone actual, moviendo la misma desde **New** a **Sprint Backlog** (_tablero de Zenhub_)
 
@@ -483,11 +483,11 @@ En primer lugar, cuando el equipo de desarrollo recibe la incidencia, se reúne 
 4. Como hemos definido anteriormente, el equipo de desarrollo hace uso de la técnica **_pair-programming_** por lo que uno de los miembros asignados (_Miembro 2_) realizará la siguiente gestión del código fuente.
 
 * Clonación del repositorio `git clone https://github.com/pedbiefre/InnosoftDiploma.git`
-* Creación de una rama para la nueva funcionalidad `git branch nombreRamaFuncionalidad`
+* Creación de una rama para la nueva funcionalidad `git branch nombreRamaFuncionalidad develop`
 * Cambio hacia la rama creada `git switch nombreRamaFuncionalidad`
 * Implementación de la solución.
 
-5. Tras implementar los cambios, se realiza una subida de los mismo hacia el repositorio.
+5. Tras implementar los cambios, se realiza una subida de los mismos hacia el repositorio.
 * Añade todos los ficheros cambiados `git add .`
 * Realiza el commit de los mismos indicando un mensaje descriptivo `git commit -am “mensaje descriptivo”`
 * Los sube al repositorio `git push`
@@ -503,11 +503,21 @@ En primer lugar, cuando el equipo de desarrollo recibe la incidencia, se reúne 
 
 9. Si los cambios se han implementado correctamente, el “Miembro1” mueve la incidencia desde **Review/QA** hasta **Done** (Permanecerá aquí hasta que se considere terminada por completo, momento en el que se pasará a **Closed**). Si no se han realizado una solución apropiada el Miembro1 vuelve a ejecutar el paso (5).
 
-10. Una vez integrado todo correctamente en develop, si la issue contiene suficiente como para considerarse un incremento funcional, hacer merge a main mediante una **_merge pull request_** gestionada como en el paso (7).
+10. Una vez integrado todo correctamente en develop, si la issue contiene suficiente como para considerarse un incremento funcional, se crea una rama release con `git branch release-_(versión de la aplicación nueva)_ develop`
 
-11. Este proceso acciona de nuevo las herramientas de integración continua tal como se indica en el paso (8)
+11. Preparación de la release realizando pruebas, corrigiendo errores que puedan encontrarse y añadiendo o actualizando la documentación que lo necesite, como el README.
 
-12. Por último, se comprueba el correcto funcionamiento de la aplicación al completo con la funcionalidad “NuevaFuncionalidad” presente.
+12. Creación de la Tag con la versión de la aplicación utilizando `git tag _numero-release_` y realización del `git push`. Esto hará que se accione el mecanismo de generación automática del archivo ejecutable en una release que por defecto, tendrá el estado de _"Draft"_ o, borrador.
+
+13. Descarga del código de la release y el ejecutable, colocación del archivo ejecutable en la raíz del proyecto y ejecución del mismo, comprobando que se haya generado correctamente y mantenga las funcionalidades que deberían estar presentes en la release. 
+
+14. Si el ejecutable se ha generado correctamente, cambio de la release de Draft a Publicada.
+
+15. Hacer merge a main y a develop mediante una **_merge pull request_** gestionada como en el paso (7).
+
+16. Este proceso acciona de nuevo las herramientas de integración continua tal como se indica en el paso (8)
+
+17. Por último, se comprueba el correcto funcionamiento de la aplicación al completo con la funcionalidad “NuevaFuncionalidad” presente en main.
 
 ### Conclusiones y trabajo futuro
 
