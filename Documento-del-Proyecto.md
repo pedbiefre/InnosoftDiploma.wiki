@@ -38,7 +38,7 @@ Para facilitar la herencia del proyecto a un futuro equipo de desarrollo, se ha 
 
 A continuación se muestran las evidencias que corroboran los datos expuestos anteriormente en la tabla. Las horas empleadas son aproximaciones, dado que no se han contabilizado.
 
-![Contribuciones](https://cdn.discordapp.com/attachments/647109368038293515/800435159056384011/Screenshot_1.jpg)
+![Contribuciones](https://media.discordapp.net/attachments/768136234287366175/800485761900085278/unknown.png?width=912&height=676)
 ![Issues](https://cdn.discordapp.com/attachments/527854315159945226/800313987131506709/unknown.png)
 ### Integración con otros equipos
 No se aplica a innosoft-diplomas
