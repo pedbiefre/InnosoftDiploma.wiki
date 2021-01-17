@@ -431,7 +431,7 @@ Para la gestión de liberaciones, el proceso de gestión de las ramas del reposi
 5. Comprobación manual de que el exe se ha generado correctamente y paso de la release del estado "borrador" a publicada, en caso de que todo vaya bien.
 6. Merge de la rama release a main y a develop.
 
-La licencia que se ha aplicado a InnosoftDiplomas es GNU versión 3. Esta licencia permite:
+La licencia que se ha aplicado a InnosoftDiplomas es _**GNU General Public License v3.0**_. Esta licencia permite:
 * Uso comercial de la aplicación. Se permite que este material y sus derivados puedan ser usados con propósitos comerciales.
 * Distribución. Se permite que el material bajo esta licencia sea distribuido.
 * Modificación. Se permite que el material bajo esta licencia pueda ser modificado.
