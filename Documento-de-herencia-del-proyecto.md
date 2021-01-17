@@ -167,6 +167,9 @@ Archivo que requiere Travis para la correcta instalación de PyInstaller.
 ### evidencias2020.xlsx
 Archivo Excel generado por la exportación de todos los datos desde Evidentia. Se proporciona como ejemplo de entrada de datos para la generación de diplomas automáticamente.
 
+### requirements.txt
+Archivo que contiene todas las librerías necesarias para que la aplicación pueda ser ejecutada. Para generarlo, se utilizó la herramienta [pipreqs](https://pypi.org/project/pipreqs/) y se añadieron manualmente las dependencias que se estimaron necesarias. Este archivo facilita la instalación de todas las dependencias con un solo comando: `pip install -r requirements.txt`
+
 # Futuras implementaciones para la aplicación Innosoft Diplomas.
 Desde el equipo de innosoft-diplomas 2020, hemos pensado varias propuestas para que los futuros desarrolladores del proyecto tengan unas bases sobre las cuales empezar a desarrollar nuevas funcionalidades del proyecto, en concreto, estas funcionalidades se corresponden con ampliaciones de las ya presentes.
 Entre ellas proponemos:
