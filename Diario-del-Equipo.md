@@ -43,8 +43,22 @@
 
   * Acuerdo 2020-01-07: El miembro del equipo que incumpla reiteradamente los acuerdos será sometido a una valoración de esfuerzo por el resto de miembros y se decidirá acerca de su continuidad en el equipo. En caso de ser necesario, el Project Manager contactará con el coordinador para la eliminación de dicho miembro del equipo.
 
-
 ### ACTA 2020-02
+* Asistentes: Enrique Merino Verde
+* Acuerdos tomados:
+  * Acuerdo 2020-02-01: Reunión con el Comité de Logística, se recogen los requisitos básicos para construir un producto mínimo viable para dar soporte a las jornadas Innosoft 2020
+
+### ACTA 2020-03
 * Asistentes: José Manuel Gata Fernández, Francisco Alé Palacios, Pedro Biedma Fresno, Miguel Yanes Ariza, Guillermo Losada Ostos, Enrique Merino Verde
 * Acuerdos tomados:
-  * Acuerdo 2020-02-01: Tras la reunión con el Comité de Logística, se acuerda que la aplicación será desarrollada para escritorio y constará de una parte de generación manual de diplomas y otra de generación automática.
+  * Acuerdo 2020-03-01: Tras la reunión con el Comité de Logística, se acuerda que la aplicación será desarrollada para escritorio y constará de una parte de generación manual de diplomas y otra de generación automática.
+
+### ACTA 2020-04
+* Asistentes: Pedro Biedma Fresno, Miguel Yanes Ariza, Enrique Merino Verde
+* Acuerdos tomados:
+  * Acuerdo 2020-04-01: Tras la reunión con el tutor, David Benavides, se acuerda que se ampliará y generalizará la aplicación para dar soporte a las jornadas Innosoft 2021 y para otros eventos, permitiendo la personalización de los diplomas. A su vez, se acuerda una nueva funcionalidad, el envío automático de correos con los diplomas generados automáticamente.
+
+### ACTA 2020-05
+* Asistentes: José Manuel Gata Fernández, Francisco Alé Palacios, Pedro Biedma Fresno, Miguel Yanes Ariza, Guillermo Losada Ostos, Enrique Merino Verde
+* Acuerdos tomados:
+  * Acuerdo 2020-05-01: Tras la revisión del Milestone M2, se acuerda con el tutor, David Benavides, que el despliegue se realizará generando un archivo ejecutable en formato ".exe" y se investigará la posibilidad de realizar empaquetado haciendo uso de SnapCraft.
