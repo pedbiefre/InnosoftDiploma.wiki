@@ -503,11 +503,11 @@ En primer lugar, cuando el equipo de desarrollo recibe la incidencia, se reúne 
 
 9. Si los cambios se han implementado correctamente, el “Miembro1” mueve la incidencia desde **Review/QA** hasta **Done** (Permanecerá aquí hasta que se considere terminada por completo, momento en el que se pasará a **Closed**). Si no se han realizado una solución apropiada el Miembro1 vuelve a ejecutar el paso (5).
 
-10. Una vez integrado todo correctamente en develop, si la issue contiene suficiente como para considerarse un incremento funcional, se crea una rama release con `git branch release- _(versión de la aplicación nueva)_ develop`
+10. Una vez integrado todo correctamente en develop, si la issue contiene suficiente como para considerarse un incremento funcional, se crea una rama release con `git branch release-(número de versión nuevo) develop`. Para más información acerca del versionado, compruebe cómo se realiza en [Gestión de liberaciones, despliegue y entregas](https://github.com/pedbiefre/InnosoftDiploma/wiki/Documento-del-Proyecto#gesti%C3%B3n-de-liberaciones-despliegue-y-entregas)
 
 11. Preparación de la release realizando pruebas, corrigiendo errores que puedan encontrarse y añadiendo o actualizando la documentación que lo necesite, como el README.
 
-12. Creación de la Tag con la versión de la aplicación utilizando `git tag _numero-release_ ` y realización del `git push`. Esto hará que se accione el mecanismo de generación automática del archivo ejecutable en una release que por defecto, tendrá el estado de _"Draft"_ o, borrador.
+12. Creación de la Tag con la versión de la aplicación utilizando `git tag (número de versión nuevo) ` y realización del `git push`. Esto hará que se accione el mecanismo de generación automática del archivo ejecutable en una release que por defecto, tendrá el estado de _"Draft"_ o, borrador.
 
 13. Descarga del código de la release y el ejecutable, colocación del archivo ejecutable en la raíz del proyecto y ejecución del mismo, comprobando que se haya generado correctamente y mantenga las funcionalidades que deberían estar presentes en la release. 
 
