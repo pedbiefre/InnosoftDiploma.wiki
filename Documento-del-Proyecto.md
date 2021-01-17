@@ -110,7 +110,7 @@ Partiendo de la base de que sólo se tenía una rama main, el proceso de desarro
 > 1. Creación de Issue en GitHub con el nombre de la funcionalidad a desarrollar.
 > 2. Asignación de la issue a la persona o personas que fueran encargadas de su desarrollo.
 > 3. Hacer pull del repositorio, recogiendo los cambios más recientes para mantenerlos actualizados.
-> 4. Apertura del proyecto en Visual Studio Code y desarrollo de la funcionalidad
+> 4. Apertura del proyecto en el IDE que tengamos configurado y desarrollo de la funcionalidad
 > 5. Una vez desarrollada, realización de pruebas para comprobar si la funcionalidad está bien integrada en la aplicación.
 > 6. Comprobación de que el resto de funcionalidades ya implementadas que eran funcionales lo siguen siendo.
 > 7. En caso de que las pruebas de **5** y **6** no hayan tenido un resultado satisfactorio, búsqueda y corrección de errores.
