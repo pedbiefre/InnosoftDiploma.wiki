@@ -39,7 +39,7 @@ Para facilitar la herencia del proyecto a un futuro equipo de desarrollo, se ha 
 A continuación se muestran las evidencias que corroboran los datos expuestos anteriormente en la tabla.
 
 INSERTAR IMAGENES
-***
+
 ### Integración con otros equipos
 No se aplica a innosoft-diplomas
 ***
