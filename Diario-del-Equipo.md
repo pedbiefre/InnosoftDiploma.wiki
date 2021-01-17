@@ -55,10 +55,13 @@
 
 ### ACTA 2020-04
 * Asistentes: Pedro Biedma Fresno, Miguel Yanes Ariza, Enrique Merino Verde
-* Acuerdos tomados:
-  * Acuerdo 2020-04-01: Tras la reunión con el tutor, David Benavides, se acuerda que se ampliará y generalizará la aplicación para dar soporte a las jornadas Innosoft 2021 y para otros eventos, permitiendo la personalización de los diplomas. A su vez, se acuerda una nueva funcionalidad, el envío automático de correos con los diplomas generados automáticamente.
+* Tras la reunión con el tutor, David Benavides, se acuerda:
+  * Acuerdo 2020-04-01: Se ampliará y generalizará la aplicación para dar soporte a las jornadas Innosoft 2021 y para otros eventos, permitiendo la personalización de los diplomas.
+  * Acuerdo 2020-04-02: Se acuerda una nueva funcionalidad, el envío automático de correos con los diplomas generados automáticamente.
+  * Acuerdo 2020-04-03: Se definirá como licencia del proyecto GNU General Public License v3.0.
 
 ### ACTA 2020-05
 * Asistentes: José Manuel Gata Fernández, Francisco Alé Palacios, Pedro Biedma Fresno, Miguel Yanes Ariza, Guillermo Losada Ostos, Enrique Merino Verde
 * Acuerdos tomados:
   * Acuerdo 2020-05-01: Tras la revisión del Milestone M2, se acuerda con el tutor, David Benavides, que el despliegue se realizará generando un archivo ejecutable en formato ".exe" intentando hacer uso de Travis y se investigará la posibilidad de realizar empaquetado haciendo uso de SnapCraft.
+  * Acuerdo 2020-05-02: Se realizará un documento de herencia del proyecto para facilitar la integración "a posteriori" con otros equipos.
