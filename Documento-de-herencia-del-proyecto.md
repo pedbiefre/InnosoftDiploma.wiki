@@ -49,6 +49,9 @@ Actualmente el proyecto presenta la siguiente estructura:
 > ↳ fonts
 * _**.travis.yml**_
 * _**InnosoftDiplomas.py**_
+* **_InnosoftDiplomas.spec_**
+* **_pyinstaller-4.1-py3-none-any.whl_**
+* **_evidencias2020.xlsx_**
 * _**requirements.txt**_
 * _**README.md**_
 
@@ -153,6 +156,16 @@ Este archivo es el archivo principal de la aplicación, en el se encuentra una �
 Este menú esta compuesto por las siguientes opciones (**DIPLOMAS AUTOMÁTICOS**, **DIPLOMAS EXTRAORDINARIOS**, **OPCIONES**, **ENVÍO DIPLOMAS POR CORREO** Y **SALIR**)
 
 Ademas de establecer la imagen de fondo de la aplicación.
+
+### InnosoftDiplomas.spec
+Archivo autogenerado por PyInstaller mediante el comando `pyi-makespec --onefile InnosoftDiplomas.py`
+Contiene las directrices para generar un único .exe, el cual genera Travis mediante el comando `pyinstaller InnosoftDiplomas.spec` especificado en **_travis.yml_**.
+
+### pyinstaller-4.1-py3-none-any.whl
+Archivo que requiere Travis para la correcta instalación de PyInstaller.
+
+### evidencias2020.xlsx
+Archivo Excel generado por la exportación de todos los datos desde Evidentia. Se proporciona como ejemplo de entrada de datos para la generación de diplomas automáticamente.
 
 # Futuras implementaciones para la aplicación Innosoft Diplomas.
 Desde el equipo de innosoft-diplomas 2020, hemos pensado varias propuestas para que los futuros desarrolladores del proyecto tengan unas bases sobre las cuales empezar a desarrollar nuevas funcionalidades del proyecto, en concreto, estas funcionalidades se corresponden con ampliaciones de las ya presentes.
