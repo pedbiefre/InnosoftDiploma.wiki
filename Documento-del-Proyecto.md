@@ -56,6 +56,7 @@ Durante la realización del proyecto, se han realizado las siguientes funcionali
 * Generación **automática** de diplomas de **asistencia** (básico y custom)
 * Generación **automática** de diplomas de **organizador**.
 * Generación de **diplomas especiales** (extraordinarios, ponente y organizador externo)
+* Generación de **diplomas genéricos**
 * **Personalización** de textos, plantillas y fuentes.
 * **Envío automático** de diplomas por **correos**.
 
@@ -80,6 +81,8 @@ Si continuamos analizando las funcionalidades dentro de la aplicación principal
 Este tipo de diplomas tienen por objetivo el ofrecer a un selecto grupo de personas una certificación especial por su labor realizada dentro del evento. El equipo hace la distinción entre 3 tipos, encontrando diplomas extraordinario, diplomas de ponentes y diplomas de organizador (se aplica este tipo de diploma para cubrir las posibles no presencia de organizadores externos dentro de Evidentia).
 
 La implementación de este tipo de diplomas pasa en primer lugar por la inserción en las correspondientes labels de las ventana de **_Tkinter_** , de la información a mostrar en los diplomas, esa información es recogida por la función de procesado de diplomas excepcionales y tras la aplicación de la plantilla correspondiente (existe una para cada tipo de diploma especial) y la fuente de texto a usar, se aplica sobre la plantilla seleccionada en el correspondiente espacio marcado por las coordenadas.
+
+De la misma manera que se generan los diplomas extraordinarios, de ponentes y de organizadores externos, también se ha implementado la posibilidad de generar un número concreto de diplomas genéricos. Enfocado, sobre todo, a jornadas presenciales en las que no se pudiese llevar cuenta de la asistencia debido a asistentes ajenos a la ETSII, en este caso.
 
 Para facilitar la tarea de localización de los diplomas generados, todas las opciones cuentan con una pequeña ventana informativa, la cual se lanza si todo ha funcionado correctamente, que indica el número de diplomas generados (aplicable únicamente a diplomas automáticos) y la ruta donde el usuario podrá encontrar el resultado de aplicar los mecanismos de generación.
 
